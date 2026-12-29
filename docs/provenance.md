@@ -22,7 +22,8 @@ The preliminary Java sources come from the original sweep commit. This preserves
 - Prompt hashes are retained. The raw prompt bodies, raw sample files and full Shalla data are omitted. The staging command reconstructs the prompt bodies from verified inputs.
 - The evaluation cache, report CSVs, profiling measurements, JMH iteration tables, runtime summaries and candidate data retain their original bytes. Intermediate evaluation batches, machine-specific command logs, old workflows, redundant diagnostic plot copies, unrelated experiments and presentation materials are omitted.
 - The replot regression test reads the bundled archive. It checks the exact 22 diagnostic PNG filenames, including the four added by A3-96. The historical assertion of 18 predated the extension. These PNGs serve a different purpose from the [figure gallery](../figures/README.md).
-- The gallery keeps the original numbers of 12 quantitative thesis figures and includes two supplementary analyses. The Chapter 2 and 5 plots use the seven archived plotting scripts. For [Figure 6.2](../figures/README.md#chapter-6), the [generator](../figures/source/plot_b3_positions.py) reuses the thesis layout and derives each position and count from the [B3 records](../archive/abc/report/candidate_results.csv).
+- The gallery includes 11 numbered plots from Chapters 2 and 5 and two supplementary plots. The seven archived plotting scripts generate all 13 from the experiment records.
+- The separate [B3 position analysis](../supplementary-analysis/b3-position-selection) uses 24 rows in [candidate_results.csv](../archive/abc/report/candidate_results.csv). Its generator checks both panels against the archived TikZ before rendering the plot.
 - This migration adds the reproduction commands, score comparison, smoke check, and navigation guides. The original experiment settings, measurements and scoring rules are preserved.
 
 ## Checks during migration

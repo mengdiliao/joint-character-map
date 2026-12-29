@@ -1,4 +1,4 @@
-"""Rebuild Figure 6.2 from the archived B3 proposals using the thesis layout."""
+"""Rebuild the supplementary analysis of B3 position selection from archived proposals."""
 import argparse
 import csv
 from pathlib import Path
@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 
 SOURCE = Path(__file__).resolve().parent
-REFERENCE = SOURCE / "tikz/experimental/b3_position_selection.tex"
+REFERENCE = SOURCE / "b3_position_selection.tex"
 DATA = SOURCE.parents[1] / "archive/abc/report/candidate_results.csv"
 
 
@@ -39,7 +39,7 @@ def render(data, layout):
     # Discard both blocks of numeric rows. Only the TikZ layout is reused.
     parts = re.split(r"(?m)(?:^\\proposal\{[^\n]+\n)+", layout)
     if len(parts) != 3:
-        raise ValueError("Expected two proposal panels in the thesis layout")
+        raise ValueError("Expected two proposal panels in the supplementary layout")
     return parts[0] + panels[0] + "\n" + parts[1] + panels[1] + "\n" + parts[2]
 
 
@@ -47,7 +47,7 @@ def build(out):
     original = REFERENCE.read_text(encoding="utf-8")
     regenerated = render(DATA, original)
     if regenerated != original:
-        raise ValueError("The B3 CSV and the archived thesis figure disagree")
+        raise ValueError("The B3 CSV and the archived supplementary figure disagree")
     out.mkdir(parents=True, exist_ok=True)
     (out / REFERENCE.name).write_text(regenerated, encoding="utf-8")
     with tempfile.TemporaryDirectory() as work:
@@ -64,7 +64,10 @@ def build(out):
                         "-no-shell-escape", wrapper.name], cwd=work, check=True)
         subprocess.run(["pdftocairo", "-svg", Path(work) / "plot.pdf",
                         out / "b3_position_selection.svg"], check=True)
-    print("Figure 6.2 matches the thesis TikZ for all 24 B3 proposals.")
+    subprocess.run(["inkscape", out / "b3_position_selection.svg", "--export-width=1800",
+                    "--export-background=white", "--export-background-opacity=1",
+                    "--export-filename=" + str(out / "b3_position_selection.png")], check=True)
+    print("Verified all 24 B3 proposals and exported the supplementary plot.")
 
 
 if __name__ == "__main__":

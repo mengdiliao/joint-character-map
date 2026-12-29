@@ -15,10 +15,20 @@ Twelve CSVs must match byte for byte. The two design overhead tables measure the
 
 The second command uses Node.js 18+ to regenerate the 11 numbered plots from Chapters 2 and 5 and two supplementary plots. It checks all 13 SVGs against [the original Git blob IDs](../figures/svg-blobs.json).
 
-For the complete [figure gallery](../figures/README.md), follow the [graphics setup instructions](../figures/README.md#rebuild-the-gallery) and run the command below. It includes the SVG checks above, regenerates Figure 6.2 from the B3 proposals, verifies its TikZ source against the thesis and exports all 14 PNG previews.
+For the complete [figure gallery](../figures/README.md), follow the [graphics setup instructions](../figures/README.md#rebuild-the-gallery) and run the command below. It runs the SVG checks above and exports all 13 PNG previews.
 
 ```sh
 python3 figures/build_gallery.py --out build/gallery
+```
+
+### Supplementary analysis of B3 position selection
+
+The [supplementary plot](../supplementary-analysis/b3-position-selection/b3_position_selection.png) shows the positions chosen in each of the 12 proposals per workload. The two panels follow the order within each response. A row number does not identify a pair across workloads.
+
+To rebuild the TikZ, SVG and PNG from the [candidate records](../archive/abc/report/candidate_results.csv), use Python 3.12, pdfLaTeX with standalone, TikZ and Latin Modern, Poppler (`pdftocairo`) and Inkscape.
+
+```sh
+python3 supplementary-analysis/b3-position-selection/plot_b3_positions.py --out build/b3-positions
 ```
 
 ## 2. Run local tests

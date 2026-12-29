@@ -1,8 +1,8 @@
 # Quantitative thesis figures
 
-[Chapter 2](#chapter-2) · [Chapter 5](#chapter-5) · [Chapter 6](#chapter-6) · [Supplementary graphics](#supplementary-graphics) · [Rebuild the gallery](#rebuild-the-gallery)
+[Chapter 2](#chapter-2) · [Chapter 5](#chapter-5) · [Supplementary graphics](#supplementary-graphics) · [Rebuild the gallery](#rebuild-the-gallery)
 
-The gallery contains 12 plots based on experimental records. Figure numbers match the thesis, so gaps correspond to omitted illustrations. Two additional plots accompany tables.
+The gallery contains 11 plots based on experimental records. Figure numbers match the thesis, so gaps correspond to omitted illustrations. Two additional plots accompany tables.
 
 Click any preview to open its vector version. Each entry links to a PNG 1,800 pixels wide. All numbered figures include the TikZ source used in the thesis. All pruning rates count query occurrences.
 
@@ -102,18 +102,6 @@ A ratio below one means a lower mean time than Optimized Bloom. The whiskers sho
 
 §5.4.3 · [SVG](svg/figure-5.5-selected-representation-runtime.svg) · [PNG](png/figure-5.5-selected-representation-runtime.png) · [TikZ](source/tikz/experimental/selected_representation_runtime.tex) · [Drawing script](source/plot_overheads.mjs) · [Data](../archive/abc/runtime/jmh_1796154283658988000/runtime_comparison.csv)
 
-## Chapter 6
-
-**Discussion**
-
-### Figure 6.2 · Which positions did the model select?
-
-Each row shows one B3 proposal in response order. Filled cells mark selected positions, and *k* counts them. The twelve Uniform proposals share positions 4, 6, −6 and −5. The Zipfian proposals have no position in common across all twelve. Each panel represents a separate response.
-
-[![B3 selected positions for 12 proposals per workload. Uniform uses eight positions in every row. Zipfian uses four to six.](png/figure-6.2-b3-position-selection.png)](svg/figure-6.2-b3-position-selection.svg)
-
-§6.3.3 · [SVG](svg/figure-6.2-b3-position-selection.svg) · [PNG](png/figure-6.2-b3-position-selection.png) · [TikZ](source/tikz/experimental/b3_position_selection.tex) · [Drawing script](source/plot_b3_positions.py) · [Data](../archive/abc/report/candidate_results.csv)
-
 ## Supplementary graphics
 
 ### Section 2.4.2 · Eight random choices of four positions
@@ -135,14 +123,12 @@ This companion to Tables 5.2 and 5.3 includes additional diagnostics. The token-
 
 ## Rebuild the gallery
 
-Run this command from the repository root with Python 3.12, Node.js 18+, Inkscape, DejaVu Sans, Poppler (`pdftocairo`) and a TeX installation with pdfLaTeX, standalone, TikZ and Latin Modern. Use a new output directory.
+Run this command from the repository root with Python 3.12, Node.js 18+, Inkscape and DejaVu Sans. Use a new output directory.
 
 ```sh
 python3 figures/build_gallery.py --out build/gallery
 ```
 
-The [gallery builder](build_gallery.py) exports 14 SVGs and 14 PNG previews. For Chapters 2 and 5, including the two supplementary plots, it verifies the generated SVGs against [archived identifiers](svg-blobs.json). The thesis uses TikZ for typesetting, so the fonts can differ from the SVG previews.
-
-For Figure 6.2, the [Python script](source/plot_b3_positions.py) rebuilds the two panels from 24 B3 rows in [candidate_results.csv](../archive/abc/report/candidate_results.csv). It checks the generated TikZ against the thesis source before rendering the SVG. The output directory also contains `b3_position_selection.tex`.
+The [gallery builder](build_gallery.py) exports 13 SVGs and 13 PNG previews. For Chapters 2 and 5, including the two supplementary plots, it verifies the generated SVGs against [archived identifiers](svg-blobs.json). The thesis uses TikZ for typesetting, so the fonts can differ from the SVG previews.
 
 See the [reproduction guide](../docs/reproduction.md) for the offline checks and the separate set of diagnostic plots.

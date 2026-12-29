@@ -7,7 +7,6 @@ import sys
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-SOURCE = HERE / "source"
 
 INDEX = {
     "2.2": "pruning_advantage",
@@ -21,7 +20,6 @@ INDEX = {
     "5.3": "experiment_b_information_loss",
     "5.4": "experiment_c_candidate_performance",
     "5.5": "selected_representation_runtime",
-    "6.2": "b3_position_selection",
     "supp-2b": "character_position_selection",
     "supp-5": "ai_interaction_overheads",
 }
@@ -44,8 +42,6 @@ def export(out):
         root = Path(work)
         plots = root / "plots"
         run(sys.executable, HERE.parent / "reproduce.py", "figures", "--out", plots)
-        run(sys.executable, SOURCE / "plot_b3_positions.py", "--out", plots)
-        shutil.copyfile(plots / "b3_position_selection.tex", out / "b3_position_selection.tex")
         for key, stem in INDEX.items():
             filename = name(key, stem)
             src = plots / (stem + ".svg")
