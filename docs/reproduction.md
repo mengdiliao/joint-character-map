@@ -13,7 +13,13 @@ The first command requires only Python 3.12. It checks the fixed designs and sel
 
 Twelve CSVs must match byte for byte. The two design overhead tables measure the time spent ranking winners on every invocation. The check compares the underlying records and validates ranking times and both derived totals separately. Floating-point sums for construction and pruning allow a relative tolerance of 1e-12. Neither the stored measurements nor the reported thesis values are overwritten.
 
-The second command requires Node.js 18+ and uses the seven scripts in [figures/source](../figures/source). It verifies all 13 SVGs against [the original Git blob IDs](../figures/svg-blobs.json). This set covers 11 numbered plots and two supplementary plots. The [figure gallery](../figures/README.md) also contains the four conceptual diagrams, PNG previews and TikZ sources. To export the entire gallery, see [Rebuild the gallery](../figures/README.md#rebuild-the-gallery).
+The second command uses Node.js 18+ to regenerate the 11 numbered plots from Chapters 2 and 5 and two supplementary plots. It checks all 13 SVGs against [the original Git blob IDs](../figures/svg-blobs.json).
+
+For the complete [figure gallery](../figures/README.md), follow the [graphics setup instructions](../figures/README.md#rebuild-the-gallery) and run the command below. It includes the SVG checks above, regenerates Figure 6.2 from the B3 proposals, verifies its TikZ source against the thesis and exports all 14 PNG previews.
+
+```sh
+python3 figures/build_gallery.py --out build/gallery
+```
 
 ## 2. Run local tests
 

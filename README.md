@@ -4,15 +4,9 @@
 
 This repository contains the experiments behind the thesis. A Joint Character Map (Joint CM) selects character positions in a string key, hashes their joint value to a single bit, and stores one bitmap per partition. An unset bit rules out the partition for an equality query. The experiments compare Joint CM with Optimized Bloom and test how much information a language model needs to propose useful positions.
 
-[Browse all 13 thesis figures](figures/README.md) · [Supplementary graphics](figures/README.md#supplementary-graphics) · [Reproduction guide](docs/reproduction.md)
+[Browse 12 quantitative thesis figures](figures/README.md) · [Supplementary graphics](figures/README.md#supplementary-graphics) · [Reproduction guide](docs/reproduction.md)
 
 ## Selected figures
-
-### How a partition is excluded
-
-**Figure 2.1** · The query `test.net` maps to an unset bit, so the partition can be skipped. The absent key `excellent.com` shares a tuple with `example.com`, producing a false positive.
-
-[![Two stored keys set bits 4 and 6. Lookups show a match, a false positive, and a correct exclusion.](figures/png/figure-2.1-joint-cm-construction-pruning.png)](figures/svg/figure-2.1-joint-cm-construction-pruning.svg)
 
 ### Where Joint CM has an advantage
 
@@ -26,7 +20,13 @@ This repository contains the experiments behind the thesis. A Joint Character Ma
 
 [![Mean and maximum pruning for four input conditions in Experiment B, with Optimized Bloom as the reference.](figures/png/figure-5.2-experiment-b-candidate-performance.png)](figures/svg/figure-5.2-experiment-b-candidate-performance.svg)
 
-[AI design workflow](figures/README.md#chapter-3) · [Chapter 5 figures](figures/README.md#chapter-5) · [SVG files](figures/svg) · [PNG files](figures/png)
+### How widely the model explores character positions
+
+**Figure 6.2** · With profiles and 8,000 records per sample (B3), all twelve Uniform proposals select eight positions and share four of them. The twelve Zipfian proposals select four to six positions, with no position common to all twelve.
+
+[![B3 selected positions for 12 proposals per workload. Uniform uses eight positions in every row. Zipfian uses four to six.](figures/png/figure-6.2-b3-position-selection.png)](figures/svg/figure-6.2-b3-position-selection.svg)
+
+[Chapter 2](figures/README.md#chapter-2) · [Chapter 5](figures/README.md#chapter-5) · [Chapter 6](figures/README.md#chapter-6) · [SVG files](figures/svg) · [PNG files](figures/png)
 
 ## Reproduce the reported results
 
@@ -38,10 +38,10 @@ python3 reproduce.py check
 
 The check validates the preliminary sweep, rebuilds the ABC report in a temporary directory, and checks runtime selection. Expected results include **13 wins in 40 comparisons** for the selected Joint CM designs in Chapter 2 and **816 evaluated report rows** for ABC. Some rows reuse a proposal under a second experiment label.
 
-To regenerate the 13 experimental SVGs, install Node.js 18 or later and run the following command. Each SVG is checked against its archived Git blob ID. The output directory must be new.
+To rebuild the 12 numbered figures and two supplementary plots from archived results, install the [graphics dependencies](figures/README.md#rebuild-the-gallery) and choose a new output directory.
 
 ```sh
-python3 reproduce.py figures --out build/figures
+python3 figures/build_gallery.py --out build/gallery
 ```
 
 [Full reproduction guide](docs/reproduction.md) · [Data preparation](docs/data-preparation.md) · [Sources and verification](docs/provenance.md)

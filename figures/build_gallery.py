@@ -9,24 +9,20 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE / "source"
 
-# The four illustrations after the numbered list have no figure number in V1.2.
 INDEX = {
-    "2.1": "joint_cm_construction_pruning",
     "2.2": "pruning_advantage",
     "2.3": "performance_decomposition",
     "2.4": "memory_budget_performance_limits",
     "2.5": "partition_size_information_loss",
     "2.6": "projected_ndv_bitmap_saturation",
     "2.7": "character_count_ceiling",
-    "3.1": "joint_cm_design_framework",
     "5.1": "a3_96_character_counts",
     "5.2": "experiment_b_candidate_performance",
     "5.3": "experiment_b_information_loss",
     "5.4": "experiment_c_candidate_performance",
     "5.5": "selected_representation_runtime",
-    "supp-2a": "independent_vs_joint",
+    "6.2": "b3_position_selection",
     "supp-2b": "character_position_selection",
-    "supp-3": "candidate_generation_feedback",
     "supp-5": "ai_interaction_overheads",
 }
 
@@ -36,8 +32,8 @@ def name(key, stem):
     return prefix + "-" + stem.replace("_", "-")
 
 
-def run(*cmd, cwd=None):
-    subprocess.run(cmd, check=True, cwd=cwd)
+def run(*cmd):
+    subprocess.run(cmd, check=True)
 
 
 def export(out):
@@ -48,15 +44,11 @@ def export(out):
         root = Path(work)
         plots = root / "plots"
         run(sys.executable, HERE.parent / "reproduce.py", "figures", "--out", plots)
-        run("node", SOURCE / "draw_candidate_workflows.mjs", plots / "candidate_generation_feedback.svg")
-        run("pdflatex", "-interaction=batchmode", "-halt-on-error", "-no-shell-escape",
-            "-output-directory=" + str(root), "framework.tex", cwd=SOURCE / "tikz")
-        run("pdftocairo", "-svg", root / "framework.pdf", plots / "joint_cm_design_framework.svg")
+        run(sys.executable, SOURCE / "plot_b3_positions.py", "--out", plots)
+        shutil.copyfile(plots / "b3_position_selection.tex", out / "b3_position_selection.tex")
         for key, stem in INDEX.items():
             filename = name(key, stem)
-            src = SOURCE / (stem + ".svg")
-            if not src.exists():
-                src = plots / (stem + ".svg")
+            src = plots / (stem + ".svg")
             svg = out / "svg" / (filename + ".svg")
             png = out / "png" / (filename + ".png")
             shutil.copyfile(src, svg)

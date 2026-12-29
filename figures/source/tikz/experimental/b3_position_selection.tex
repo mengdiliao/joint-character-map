@@ -1,0 +1,63 @@
+% Rows from joint-character-map/archive/abc/report/candidate_results.csv.
+% B3_uniform_01--12 and B3_zipf_01--12, in proposal order. Indices are literal.
+\begingroup
+\definecolor{chSixSlate}{HTML}{53616C}
+\definecolor{chSixGrid}{HTML}{E2E6E9}
+\definecolor{chSixLight}{HTML}{F7F9FA}
+\begin{tikzpicture}[x=0.171111111mm,y=-0.171111111mm,inner sep=0pt,outer sep=0pt,
+    heading/.style={font=\sffamily\bfseries\fontsize{10}{12}\selectfont,text=Oracle},
+    tick/.style={font=\sffamily\fontsize{8.25}{9.5}\selectfont,text=chSixSlate},
+    axisnote/.style={font=\sffamily\fontsize{9}{10}\selectfont,text=Oracle}]
+\path[use as bounding box] (0,0) rectangle (900,731);
+\newcommand{\panelhead}[1]{%
+    \node[heading,anchor=west] at (10,16) {#1};
+    \node[axisnote] at (289,16) {From the start};
+    \node[axisnote] at (679,16) {From the end};
+    \draw[ProjectionLoss,line width=.6pt] (85,34)--(493,34) (521,34)--(837,34);
+    \node[tick,anchor=east] at (71,52) {Proposal};
+    \node[axisnote] at (871,52) {$k$};
+    \foreach \p in {0,...,12} \node[tick] at ({97+32*\p},52) {\p};
+    \foreach \p in {10,9,...,1} \node[tick] at ({535+32*(10-\p)},52) {\textminus{}\p};
+    \foreach \r in {1,...,12}{
+        \node[tick,anchor=east] at (60,{55+24*\r}) {\r};
+        \foreach \p in {0,...,12} \path[draw=chSixGrid,fill=chSixLight,line width=.35pt] ({97+32*\p-14},{55+24*\r-10}) rectangle ++(28,20);
+        \foreach \p in {-10,...,-1} \path[draw=chSixGrid,fill=chSixLight,line width=.35pt] ({535+32*(\p+10)-14},{55+24*\r-10}) rectangle ++(28,20);
+    }}
+\newcommand{\proposal}[3]{%
+    \node[axisnote] at (871,{55+24*#1}) {#2};
+    \foreach \p in {#3}{
+        \pgfmathsetmacro{\xx}{ifthenelse(\p<0,535+32*(\p+10),97+32*\p)}
+        \path[draw=JointCM,fill=JointCM,line width=.35pt] (\xx-14,{55+24*#1-10}) rectangle ++(28,20);
+    }}
+\begin{scope}[shift={(0,0)}]
+\panelhead{(a) Uniform}
+\proposal{1}{8}{4,5,6,7,-8,-7,-6,-5}
+\proposal{2}{8}{0,4,5,6,-7,-6,-5,-4}
+\proposal{3}{8}{1,4,5,6,7,-7,-6,-5}
+\proposal{4}{8}{3,4,5,6,-8,-7,-6,-5}
+\proposal{5}{8}{4,5,6,8,-9,-7,-6,-5}
+\proposal{6}{8}{0,2,4,5,6,-7,-6,-5}
+\proposal{7}{8}{4,5,6,7,8,-7,-6,-5}
+\proposal{8}{8}{2,4,5,6,7,-6,-5,-1}
+\proposal{9}{8}{4,5,6,-8,-7,-6,-5,-1}
+\proposal{10}{8}{0,4,5,6,7,8,-6,-5}
+\proposal{11}{8}{3,4,5,6,7,-6,-5,-4}
+\proposal{12}{8}{4,6,8,10,-10,-8,-6,-5}
+\end{scope}
+\begin{scope}[shift={(0,373)}]
+\panelhead{(b) Zipfian}
+\proposal{1}{6}{4,5,6,-7,-6,-5}
+\proposal{2}{4}{4,6,-6,-5}
+\proposal{3}{5}{1,4,5,-6,-5}
+\proposal{4}{6}{3,4,5,-6,-5,-4}
+\proposal{5}{5}{4,5,-6,-5,-1}
+\proposal{6}{5}{0,4,7,-7,-5}
+\proposal{7}{4}{5,7,-8,-6}
+\proposal{8}{4}{4,5,6,7}
+\proposal{9}{4}{-8,-7,-6,-5}
+\proposal{10}{6}{2,4,6,-7,-5,-2}
+\proposal{11}{5}{4,8,12,-9,-5}
+\proposal{12}{6}{3,5,9,-10,-6,-4}
+\end{scope}
+\end{tikzpicture}
+\endgroup
