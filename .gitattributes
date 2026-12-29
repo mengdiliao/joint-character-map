@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jar binary
+*.bat -text
+*.csv -text
+*.tsv -text
+archive/** -text

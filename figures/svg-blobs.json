@@ -1,0 +1,15 @@
+{
+  "a3_96_character_counts.svg": "5aa8c2d91904963c39f87bb8546cb4c6361cf9c5",
+  "ai_interaction_overheads.svg": "9ffcc010be0f3b1e38842901759ddca0bdc0dff9",
+  "character_count_ceiling.svg": "35f37e4f6127ef4b14e347047a95ba5674749f84",
+  "character_position_selection.svg": "682fc365af9eb85e9351ea46de85584455a13cf7",
+  "experiment_b_candidate_performance.svg": "0fda7c6fc9d5bf9fa529a7a9e84177495c6826e9",
+  "experiment_b_information_loss.svg": "a5fa16c07cf02a04097daf6ba809de63f3fe5a16",
+  "experiment_c_candidate_performance.svg": "f382b33c5d0b7d513540cbf56e876f7458fe849e",
+  "memory_budget_performance_limits.svg": "cdf470c2224cb11572ab693f0ecb832fdce42890",
+  "partition_size_information_loss.svg": "7b13cd389fed93284026bec0cbcb1906c3c1fc72",
+  "performance_decomposition.svg": "31440d5c79498a9b825831ebed1c7607f15e24b9",
+  "projected_ndv_bitmap_saturation.svg": "8a421f48d49470bba47df524cb3a3488b0857e21",
+  "pruning_advantage.svg": "48e56944d681c39fdf6c2d56a08336eed7d82e9e",
+  "selected_representation_runtime.svg": "fdfce0e927509c045003fc76e195868630fbadd7"
+}

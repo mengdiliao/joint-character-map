@@ -1,0 +1,1162 @@
+{
+  "A2_k1": {
+    "response": "{\"candidates\":[{\"positions\":[0],\"reason\":\"The first character separates key families and leading letters or digits, which is likely clustered under ordered partitions.\"},{\"positions\":[1],\"reason\":\"The second character refines prefix clustering for domains and IPv4 addresses while keeping very few distinct bitmap bits.\"},{\"positions\":[2],\"reason\":\"The third character still lies within the prefix region that is often concentrated per partition.\"},{\"positions\":[8],\"reason\":\"Position 8 is often the first host character after an https:// scheme, adding discrimination for URLs.\"},{\"positions\":[3],\"reason\":\"The fourth character captures IPv4 octet boundaries and further domain prefix variation.\"},{\"positions\":[12],\"reason\":\"Position 12 often holds the host start after https://www., a common URL pattern.\"},{\"positions\":[11],\"reason\":\"Position 11 often holds the host start after http://www., or the host's second character after https://www.\"},{\"positions\":[4],\"reason\":\"The fifth character adds mid-prefix variation but may be less clustered within partitions.\"},{\"positions\":[-1],\"reason\":\"The last character reflects TLD endings, path endings or final IPv4 digits, all with low saturation.\"},{\"positions\":[-2],\"reason\":\"The second-to-last character adds suffix variation and uses the missing symbol for very short keys.\"},{\"positions\":[-3],\"reason\":\"The third-to-last character often distinguishes TLD lengths and dot placement.\"},{\"positions\":[5],\"reason\":\"The sixth character offers some additional prefix discrimination, though URL schemes may make it nearly constant.\"}]}",
+    "sha256": "a7a57de40b6e4b19e1030b1d905ecee6f2cc2f925f25250f9c9f6fec6a12ba13",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 617,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1145,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 614
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 614,
+      "non_thinking_output_tokens": 531,
+      "status": "received",
+      "elapsed_seconds": 12.478161957580596,
+      "validation_seconds": 0.0009393338114023209
+    },
+    "count": {
+      "condition": "A2_k1",
+      "prompt_sha256": "253dee360da574a027e95c77348fa1586cdaf78d5ad076c819d2c91d1c4f8e41",
+      "model": "claude-opus-5-5",
+      "input_tokens": 617,
+      "within_budget": true,
+      "elapsed_seconds": 0.33817112538963556,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A2_k2": {
+    "response": "{\"candidates\":[{\"positions\":[-2,-1],\"reason\":\"The last two characters capture TLD and path-suffix variation with moderate cardinality, which keeps saturation low.\"},{\"positions\":[-3,-1],\"reason\":\"Skipping -2 separates TLD endings such as .com and .org from file and digit suffixes.\"},{\"positions\":[0,-1],\"reason\":\"The first character distinguishes URLs, domains and IPs, and pairing it with the final character adds variety.\"},{\"positions\":[8,-1],\"reason\":\"Position 8 falls inside the host part of most URLs, while the last character adds suffix diversity.\"},{\"positions\":[4,-2],\"reason\":\"Position 4 separates http from https and www-style keys, combined with a moderately varied tail character.\"},{\"positions\":[12,-1],\"reason\":\"A mid-string position adds host or path entropy, and the end anchor keeps the tuple count bounded.\"},{\"positions\":[11,-2],\"reason\":\"This pairs mid-string host entropy with the second-to-last character for balanced discrimination.\"},{\"positions\":[-5,-1],\"reason\":\"Two tail positions catch extension dots and IP octet digits without exploding the tuple count.\"},{\"positions\":[1,-3],\"reason\":\"An early domain or IP character combined with a tail character discriminates keys with no scheme prefix.\"},{\"positions\":[7,-4],\"reason\":\"Position 7 is the first host character after http://, and -4 often marks the TLD dot boundary.\"},{\"positions\":[8,12],\"reason\":\"Two host-region positions give strong discrimination for URL-heavy partitions.\"},{\"positions\":[10,-6],\"reason\":\"Mid and tail-interior positions spread entropy while staying moderately sparse.\"}]}",
+    "sha256": "b1dd36f046a1404e5981e129189a13364ef8ef5ea287b5dae91c42d57f94080c",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 617,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1119,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 538
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 538,
+      "non_thinking_output_tokens": 581,
+      "status": "received",
+      "elapsed_seconds": 12.31150241708383,
+      "validation_seconds": 0.0009027919732034206
+    },
+    "count": {
+      "condition": "A2_k2",
+      "prompt_sha256": "d4e2140edf0a6a9796df6ffa1dc1eedef9df0efc11f110e8dfd1995ca63b9a5f",
+      "model": "claude-opus-5-5",
+      "input_tokens": 617,
+      "within_budget": true,
+      "elapsed_seconds": 0.19269629195332527,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A2_k3": {
+    "response": "{\"candidates\":[{\"positions\":[0,4,-1],\"reason\":\"Separates URLs from bare hosts and http from https, with a moderately varied final symbol.\"},{\"positions\":[0,-4,-1],\"reason\":\"Captures key type plus TLD-dot alignment and the final character, keeping cardinality moderate.\"},{\"positions\":[0,1,-1],\"reason\":\"Joins leading characters for hosts and IPs with the last character while limiting distinct tuples.\"},{\"positions\":[1,-2,-1],\"reason\":\"Joins the second character with the last two symbols to spread TLDs and IPv4 octet endings.\"},{\"positions\":[0,8,-2],\"reason\":\"Uses position 8 for the https domain start, anchored by the prefix and penultimate symbol.\"},{\"positions\":[4,8,-1],\"reason\":\"Joins the scheme discriminator, the domain start in URLs and the varied last symbol.\"},{\"positions\":[2,-3,-1],\"reason\":\"Joins mid-prefix variation with end symbols, giving balanced discrimination for domains and IPs.\"},{\"positions\":[0,-5,-1],\"reason\":\"Picks up the character before common four-character TLD suffixes plus the end, keeping saturation moderate.\"},{\"positions\":[1,7,-3],\"reason\":\"Uses position 7 for the http domain start, plus prefix and suffix context.\"},{\"positions\":[3,9,-1],\"reason\":\"Joins mid positions inside hostnames or URL domains with the final character for moderate entropy.\"},{\"positions\":[8,-2,-1],\"reason\":\"Captures the URL domain start with the two final symbols for stronger discrimination.\"},{\"positions\":[5,10,-1],\"reason\":\"Covers interior host or domain characters plus the end symbol as a diversified alternative.\"}]}",
+    "sha256": "df2c4448459789e0271f4d0e5fe8a00aa0a4f4c709e3b48e7d96c93d67bbc6fe",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 617,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1305,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 705
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 705,
+      "non_thinking_output_tokens": 600,
+      "status": "received",
+      "elapsed_seconds": 18.758106875233352,
+      "validation_seconds": 0.00172887509688735
+    },
+    "count": {
+      "condition": "A2_k3",
+      "prompt_sha256": "11a16678e82208f82a27055f1118c4ad09aedb372b37b367cd1b58aab49ca62f",
+      "model": "claude-opus-5-5",
+      "input_tokens": 617,
+      "within_budget": true,
+      "elapsed_seconds": 0.1911622080951929,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A2_k4": {
+    "response": "{\"candidates\":[{\"positions\":[0,1,-2,-1],\"reason\":\"Leading characters separate key types while the final two characters add moderate suffix discrimination without heavy saturation.\"},{\"positions\":[0,4,-3,-1],\"reason\":\"Position 4 separates http from https, and the end characters capture TLD and path endings.\"},{\"positions\":[0,7,-4,-1],\"reason\":\"Position 7 hits the URL host start or a domain body, and -4 often captures the dot before the TLD.\"},{\"positions\":[0,2,8,-1],\"reason\":\"Mixes stable prefix characters with the variable host-start character at 8 and the last character for balanced entropy.\"},{\"positions\":[1,4,-5,-2],\"reason\":\"Mid-entropy positions from both ends avoid the most variable single characters to limit bitmap fill.\"},{\"positions\":[0,-3,-2,-1],\"reason\":\"The full suffix tail discriminates TLDs and IP octet endings, while the first character separates key types.\"},{\"positions\":[0,1,2,-1],\"reason\":\"Prefix-heavy selection suits partitions clustered by key order and adds the last character for spread.\"},{\"positions\":[0,3,-6,-1],\"reason\":\"Sparse sampling of both ends keeps tuple cardinality moderate while covering domain and path structure.\"},{\"positions\":[4,8,-2,-1],\"reason\":\"Scheme indicator plus the host start and suffix pair targets URL-dominated partitions.\"},{\"positions\":[0,5,9,-1],\"reason\":\"Spaced forward positions catch scheme separators and early host characters, while the end character adds suffix discrimination.\"},{\"positions\":[0,1,7,-2],\"reason\":\"Prefix pair plus host-boundary and penultimate characters balance discrimination against saturation.\"},{\"positions\":[2,6,-4,-1],\"reason\":\"Low-variance URL positions combined with TLD-dot and final characters limit distinct tuples per partition.\"}]}",
+    "sha256": "dac6740889e71e103b257583957894ffabc9f53f5d1cb0b5313024800c3ce645",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 617,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1583,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 922
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 922,
+      "non_thinking_output_tokens": 661,
+      "status": "received",
+      "elapsed_seconds": 15.721813833806664,
+      "validation_seconds": 0.0006977496668696404
+    },
+    "count": {
+      "condition": "A2_k4",
+      "prompt_sha256": "450adc3b7e58dd605ead96227a7940ba358a8438ef0842df400f3b7405b00676",
+      "model": "claude-opus-5-5",
+      "input_tokens": 617,
+      "within_budget": true,
+      "elapsed_seconds": 0.365639166906476,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A2_k5": {
+    "response": "{\"candidates\":[{\"positions\":[0,1,2,3,4],\"reason\":\"A pure prefix projection stays nearly constant within range-like partitions, which separates partitions while keeping bitmap fill low.\"},{\"positions\":[0,1,2,-2,-1],\"reason\":\"The leading characters capture scheme, host or first octet, and the last two characters add mild TLD or path-end discrimination.\"},{\"positions\":[0,4,8,-4,-1],\"reason\":\"Sparse sampling spans the scheme boundary, host start and suffix, so related positions add little redundancy.\"},{\"positions\":[0,1,-3,-2,-1],\"reason\":\"Low-entropy prefix and TLD-like suffix symbols limit distinct tuples per partition, avoiding saturation.\"},{\"positions\":[0,2,4,6,-1],\"reason\":\"Alternating prefix positions catch IPv4 digit and dot structure and domain starts with moderate cardinality.\"},{\"positions\":[7,8,9,-2,-1],\"reason\":\"Positions 7 to 9 fall at the URL host start after the scheme, and the suffix symbols separate key families.\"},{\"positions\":[0,3,7,11,-1],\"reason\":\"Evenly spaced prefix probes plus the final character trade discrimination against tuple diversity.\"},{\"positions\":[0,1,5,-5,-1],\"reason\":\"Position 5 and -5 often hit scheme, octet or second-level-domain boundaries, giving informative but bounded variation.\"},{\"positions\":[1,2,3,-3,-1],\"reason\":\"This mixes early host or octet characters with suffix markers while skipping the most uniform first character.\"},{\"positions\":[0,8,12,-6,-1],\"reason\":\"Mid-URL host characters and a pre-TLD suffix character add discrimination without many high-entropy tail positions.\"},{\"positions\":[0,1,2,3,-1],\"reason\":\"A strongly prefix-weighted tuple keeps per-partition cardinality small, and the last character offers cheap extra pruning.\"},{\"positions\":[0,2,-8,-4,-1],\"reason\":\"Deeper suffix sampling catches domain-label and path variation for keys whose prefixes are shared.\"}]}",
+    "sha256": "73d8e56fb7d5daf30bb84c1ac121b0808f396688a43563873fc1ee0f35be63f3",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 617,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1557,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 818
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 818,
+      "non_thinking_output_tokens": 739,
+      "status": "received",
+      "elapsed_seconds": 16.425828292034566,
+      "validation_seconds": 0.0023399172350764275
+    },
+    "count": {
+      "condition": "A2_k5",
+      "prompt_sha256": "47582d40e98872ecc85551f3def59ac84dfc3da910657b31600ff8f227fb7374",
+      "model": "claude-opus-5-5",
+      "input_tokens": 617,
+      "within_budget": true,
+      "elapsed_seconds": 0.18607587506994605,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A2_k6": {
+    "response": "{\"candidates\":[{\"positions\":[0,1,2,3,4,5],\"reason\":\"A contiguous prefix keeps the distinct tuples per partition low if partitions follow key order, while still separating partitions.\"},{\"positions\":[8,9,10,11,12,13],\"reason\":\"These positions skip URL scheme boilerplate and capture the start of the host, giving strong discrimination.\"},{\"positions\":[0,4,8,10,12,-1],\"reason\":\"Spaced prefix positions plus the last character balance scheme or domain separation against saturation.\"},{\"positions\":[0,2,4,6,-2,-1],\"reason\":\"Alternating early characters plus the final two characters mix the key type with tail variability.\"},{\"positions\":[1,3,5,7,9,11],\"reason\":\"Odd interior positions sample host characters with moderate cardinality to limit bitmap fill.\"},{\"positions\":[4,5,6,7,8,9],\"reason\":\"This window spans the protocol delimiter and the start of the domain, distinguishing http, https and bare hosts.\"},{\"positions\":[0,1,2,-3,-2,-1],\"reason\":\"Three leading and three trailing characters capture the key type plus a TLD or final octet with bounded distinct counts.\"},{\"positions\":[-6,-5,-4,-3,-2,-1],\"reason\":\"A contiguous suffix discriminates by path endings, TLDs and IPv4 tails.\"},{\"positions\":[0,3,7,11,15,-1],\"reason\":\"Widely spread positions cover the whole prefix region cheaply, plus the last character.\"},{\"positions\":[2,5,8,12,-4,-1],\"reason\":\"Sparse prefix and suffix sampling aims for medium discrimination with controlled saturation.\"},{\"positions\":[0,1,8,9,-2,-1],\"reason\":\"Pairs at the start, the host start and the end combine the coarse type with finer host and tail signals.\"},{\"positions\":[6,7,8,9,10,-1],\"reason\":\"The host-onset window plus the final character targets domain-level clustering within partitions.\"}]}",
+    "sha256": "8654e0e20a6a70cfb4a4394135bdf0e695d8b540804e0a1781cdb02921bb347b",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 617,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1317,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 629
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 629,
+      "non_thinking_output_tokens": 688,
+      "status": "received",
+      "elapsed_seconds": 12.982389125041664,
+      "validation_seconds": 0.0016713747754693031
+    },
+    "count": {
+      "condition": "A2_k6",
+      "prompt_sha256": "9ce553a52762982ec5d46d3b13f1473c12441f0e31a4404efc92818ed2fe1778",
+      "model": "claude-opus-5-5",
+      "input_tokens": 617,
+      "within_budget": true,
+      "elapsed_seconds": 0.2098296657204628,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A2_k7": {
+    "response": "{\"candidates\":[{\"positions\":[0,1,2,3,4,5,6],\"reason\":\"A pure leading prefix keeps distinct tuples per partition low under range-like partitioning, which limits bitmap saturation.\"},{\"positions\":[0,1,2,3,4,5,-1],\"reason\":\"Prefix-heavy tuple plus the last character adds a little discrimination for IPv4 last digits and TLDs without many extra distinct values.\"},{\"positions\":[0,2,4,6,8,10,12],\"reason\":\"Sparse early sampling spans the scheme and the start of the host, trading some cardinality for wider coverage.\"},{\"positions\":[7,8,9,10,11,-2,-1],\"reason\":\"Targets the first host characters after an http:// or https:// scheme plus the TLD tail, which is where URLs differ most.\"},{\"positions\":[0,1,2,3,-3,-2,-1],\"reason\":\"Mixes a short prefix with the low-entropy suffix, separating key families such as IPs, domains and URLs at moderate cardinality.\"},{\"positions\":[0,5,8,9,10,-4,-1],\"reason\":\"The scheme indicator and early host bytes combined with suffix anchors discriminate URLs while keeping domains distinct.\"},{\"positions\":[4,8,9,10,11,12,13],\"reason\":\"Distinguishes http from https at position 4 and samples the host body for partitions grouped by domain.\"},{\"positions\":[0,1,2,-5,-4,-3,-1],\"reason\":\"A suffix-weighted tuple captures TLD and IPv4 tail variation with limited distinct values per partition.\"},{\"positions\":[1,3,5,7,9,11,13],\"reason\":\"Interleaved odd positions cover both domain starts and URL host starts with less redundancy than contiguous bytes.\"},{\"positions\":[-7,-6,-5,-4,-3,-2,-1],\"reason\":\"A pure suffix suits hash-like partitions where shared endings like .com keep saturation moderate.\"},{\"positions\":[0,1,8,12,15,-3,-1],\"reason\":\"Widely spaced positions catch the key type, the host region and the ending while capping tuple diversity.\"},{\"positions\":[0,1,2,3,4,8,-1],\"reason\":\"A strong prefix plus one host byte and the last character balances range pruning against added discrimination.\"}]}",
+    "sha256": "0c4ab990fa658fe7b92560ea089fc69c69aed9fd4e28b79b1db52d15783140c7",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 617,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1480,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 692
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 692,
+      "non_thinking_output_tokens": 788,
+      "status": "received",
+      "elapsed_seconds": 15.595230415929109,
+      "validation_seconds": 0.0022898749448359013
+    },
+    "count": {
+      "condition": "A2_k7",
+      "prompt_sha256": "9a015ee5c689e1df1a86b9c38fe1b9cbb721767a75de3bcaad373c63dc628ed0",
+      "model": "claude-opus-5-5",
+      "input_tokens": 617,
+      "within_budget": true,
+      "elapsed_seconds": 0.18871279200538993,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A2_k8": {
+    "response": "{\"candidates\":[{\"positions\":[0,1,2,3,4,5,6,7],\"reason\":\"A pure prefix keeps per-partition tuple counts low if partitions are key-ordered, while still separating partitions.\"},{\"positions\":[8,9,10,11,12,13,14,15],\"reason\":\"These positions skip common URL scheme prefixes and capture the start of host names, where variability is high.\"},{\"positions\":[0,1,2,3,-4,-3,-2,-1],\"reason\":\"Combines leading characters with TLD or path endings for moderate distinctness.\"},{\"positions\":[0,2,4,6,8,10,12,14],\"reason\":\"Sparse sampling across the first 16 characters spreads discrimination without fully enumerating dense substrings.\"},{\"positions\":[-8,-7,-6,-5,-4,-3,-2,-1],\"reason\":\"A pure suffix captures domain endings and IPv4 trailing octets.\"},{\"positions\":[0,1,2,3,8,9,10,11],\"reason\":\"Pairs the scheme or leading label with the early host region to balance saturation and selectivity.\"},{\"positions\":[4,5,6,7,8,9,10,11],\"reason\":\"Targets the scheme-to-host boundary region, where URLs and domains diverge.\"},{\"positions\":[0,1,8,9,12,13,-2,-1],\"reason\":\"Mixes prefix, mid-host and final characters for broad coverage with limited tuple explosion.\"},{\"positions\":[0,1,2,3,4,5,-2,-1],\"reason\":\"A prefix-heavy projection with a short suffix tie-breaker limits bitmap fill.\"},{\"positions\":[7,8,9,10,11,12,-3,-1],\"reason\":\"Captures the post-scheme host start plus TLD hints for URL-heavy data.\"},{\"positions\":[-16,-14,-12,-10,-8,-6,-4,-2],\"reason\":\"Alternating suffix positions sample the tails of long URLs without contiguous redundancy.\"},{\"positions\":[0,1,2,10,11,12,-5,-1],\"reason\":\"Three-region sampling diversifies discrimination while keeping distinct tuples moderate.\"}]}",
+    "sha256": "a04a7a966b1c36592e26afd21b9dca4d518ff7000dc62168cf6e473a897409bf",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 617,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1437,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 707
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 707,
+      "non_thinking_output_tokens": 730,
+      "status": "received",
+      "elapsed_seconds": 13.3864114577882,
+      "validation_seconds": 0.001613333821296692
+    },
+    "count": {
+      "condition": "A2_k8",
+      "prompt_sha256": "9d05cd51a6a59f8def58ca67a2874b91a529bbc6abec4679a31dbf89717775d2",
+      "model": "claude-opus-5-5",
+      "input_tokens": 617,
+      "within_budget": true,
+      "elapsed_seconds": 0.18257954204455018,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3": {
+    "response": "{\"candidates\":[{\"positions\":[-3,-2,-1],\"reason\":\"The suffix trigram captures varied URL path endings, domain TLD tails and IPv4 final octets with moderate cardinality.\"},{\"positions\":[-2,-1],\"reason\":\"A low-cardinality suffix pair keeps the bitmap sparse while still separating TLDs and numeric endings.\"},{\"positions\":[0,-2,-1],\"reason\":\"The first character separates URLs, domains and IPs, and the last two characters add tail discrimination.\"},{\"positions\":[0,1,2,3],\"reason\":\"The leading prefix is near-constant within partitions if the data is range-partitioned, giving very low saturation.\"},{\"positions\":[0,1,2,3,4,5],\"reason\":\"A deeper prefix gives stronger discrimination under sorted partitioning while staying clustered within partitions.\"},{\"positions\":[4,5,-2,-1],\"reason\":\"Positions 4 and 5 distinguish http from https and the start of domain text, combined with suffix variety.\"},{\"positions\":[0,1,-3,-1],\"reason\":\"Mixing prefix type cues with sparse suffix characters balances distinct tuples against bit fill.\"},{\"positions\":[8,9,-2,-1],\"reason\":\"Positions just after https:// sample host characters, combined with the key tail.\"},{\"positions\":[-5,-3,-1],\"reason\":\"Spaced suffix positions reach into TLD and path segments while limiting correlated redundancy.\"},{\"positions\":[12,-4,-1],\"reason\":\"A mid-host position adds discrimination for long keys, while short keys collapse to the missing symbol.\"},{\"positions\":[1,2,-2,-1],\"reason\":\"Early non-leading characters vary across domains and IP octets, complementing the suffix pair.\"},{\"positions\":[2,6,10,-1],\"reason\":\"Spread positions sample several segments of the key with a modest tuple count.\"}]}",
+    "sha256": "28ab066a8b94f9cac25727b4c3919a8de1db9b23a8b69c031c890068a59b22fe",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1459,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 813
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 813,
+      "non_thinking_output_tokens": 646,
+      "status": "received",
+      "elapsed_seconds": 16.611145041882992,
+      "validation_seconds": 0.00220579095184803
+    },
+    "count": {
+      "condition": "A3",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.20246966695412993,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "B1_uniform": {
+    "response": "{\"candidates\":[{\"positions\":[4,5,6,-5],\"reason\":\"Positions 4-6 cover the start of the domain name in www keys and the middle of the name in other keys, and -5 adds the character before a .com suffix, giving moderate distinctness.\"},{\"positions\":[3,4,5,-6,-5],\"reason\":\"Position 3 separates www keys from other keys, and the two name characters before the suffix add discrimination without making every key unique.\"},{\"positions\":[4,5,-5],\"reason\":\"Three high-entropy characters give a compact projection, so repeated common values lower bitmap fill while rarer values can still prune.\"},{\"positions\":[0,4,5,-5,-4],\"reason\":\"Position 0 separates key families, and -4 tells four-character endings such as .com apart from two-letter country domains.\"},{\"positions\":[5,6,7,-6],\"reason\":\"Positions 5-7 skip the constant www. prefix, and one suffix-side name character adds moderate discrimination.\"},{\"positions\":[2,4,5,6,-5,-4],\"reason\":\"This richer tuple mixes prefix-family, domain-name and suffix-boundary characters for strong discrimination with acceptable saturation.\"},{\"positions\":[0,1,4,5,-5],\"reason\":\"Positions 0-1 capture the leading letters of non-www keys, while positions 4-5 capture the leading letters of www domain names.\"},{\"positions\":[4,6,8,-5,-3],\"reason\":\"Spaced positions reduce correlation between neighboring characters, and -3 distinguishes the ending com from net, org and others.\"},{\"positions\":[4,5,6,7],\"reason\":\"The four characters after the start give near-domain-start entropy and become the missing symbol on very short keys.\"},{\"positions\":[0,4,-6,-5,-1],\"reason\":\"This tuple combines the first character, the start of www domain names, two name characters before the suffix and the final suffix character.\"},{\"positions\":[3,5,7,-5,-2],\"reason\":\"Alternating positions plus a suffix character balance per-partition distinct counts against the 4,096-bit saturation limit.\"},{\"positions\":[1,4,5,-7,-5],\"reason\":\"These moderately correlated positions trade some uniqueness for lower bitmap fill across both www and non-www key shapes.\"}]}",
+    "sha256": "cb5bbc2091b7811bde9c26a6a71e325afd76e480edb3730347c08e8c31c5acc0",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 1847,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3139,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 2371
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 2371,
+      "non_thinking_output_tokens": 768,
+      "status": "received",
+      "elapsed_seconds": 34.4428048748523,
+      "validation_seconds": 0.001317415852099657
+    },
+    "count": {
+      "condition": "B1_uniform",
+      "prompt_sha256": "b2c2b80e7c2f65cb6cc0165f398be1cbd7cf35e27fcc07150f98323d2bcf789e",
+      "model": "claude-opus-5-5",
+      "input_tokens": 1847,
+      "within_budget": true,
+      "elapsed_seconds": 0.19476212467998266,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "B1_zipf": {
+    "response": "{\"candidates\":[{\"positions\":[4,5,-5],\"reason\":\"Uses the first two characters after a likely www. prefix and the character before a common three-letter suffix, avoiding constant www and com positions.\"},{\"positions\":[4,-6,-5],\"reason\":\"Combines one leading content character with two characters at the end of the domain label for moderate cardinality.\"},{\"positions\":[5,-6,-5],\"reason\":\"Shifts the leading character to position 5 to reduce skew from common starts such as sex and por.\"},{\"positions\":[4,5,-6],\"reason\":\"Pairs two leading content characters with one late label character, giving about three symbols of entropy without saturating the bitmap.\"},{\"positions\":[4,6,-6,-5],\"reason\":\"Four spread-out content positions give higher discrimination where partitions have fewer distinct keys.\"},{\"positions\":[5,6,-5],\"reason\":\"Uses mid-leading characters that vary strongly across both www and non-www hosts.\"},{\"positions\":[4,7,-5],\"reason\":\"Spaced leading positions reduce correlation between adjacent characters while keeping the tuple count moderate.\"},{\"positions\":[3,4,-7,-5],\"reason\":\"Position 3 separates www hosts (a dot there) from non-www hosts, and position -7 reaches into longer TLD patterns such as co.uk.\"},{\"positions\":[0,4,-6,-5],\"reason\":\"Position 0 encodes the www versus non-www split while the other positions supply content discrimination.\"},{\"positions\":[4,5,-5,-4],\"reason\":\"Position -4 encodes TLD shape (dot for .com/.net versus a letter for .co.uk) alongside the content characters.\"},{\"positions\":[5,-7,-5],\"reason\":\"Three weakly correlated positions balance tuple distinctness against bitmap fill.\"},{\"positions\":[4,-7,-6,-5],\"reason\":\"Captures the domain label's tail plus the first content character, so the projection works well even when prefixes are shared.\"}]}",
+    "sha256": "7ccbe4e223f54bf217e2d6559a4201fed7843c82f619303353e360c240903b14",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 1836,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1839,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 1171
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 1171,
+      "non_thinking_output_tokens": 668,
+      "status": "received",
+      "elapsed_seconds": 19.90968649974093,
+      "validation_seconds": 0.0016644168645143509
+    },
+    "count": {
+      "condition": "B1_zipf",
+      "prompt_sha256": "698481fe3556293e3edc3f6242fa5eaceacd9434762bf2933b8d2fb20dc75e49",
+      "model": "claude-opus-5-5",
+      "input_tokens": 1836,
+      "within_budget": true,
+      "elapsed_seconds": 0.2907755421474576,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "B2_uniform": {
+    "response": "{\"candidates\":[{\"positions\":[4,-5],\"reason\":\"Pairs the high-entropy character after 'www.' or inside the name with the last name character before '.com', giving moderate tuple diversity.\"},{\"positions\":[5,-5],\"reason\":\"Shifts the start probe one character deeper to avoid common first letters while keeping the strong pre-TLD character.\"},{\"positions\":[4,-6],\"reason\":\"Uses the second-to-last name character, which varies widely, together with the post-'www.' position.\"},{\"positions\":[3,-5],\"reason\":\"Position 3 separates 'www.' keys from others and from IPs, while -5 adds name entropy.\"},{\"positions\":[-1,4,-5],\"reason\":\"Adds the TLD-final character to split .de, .nl and .fr keys at a modest cost in bitmap saturation.\"},{\"positions\":[-5,-6],\"reason\":\"Two adjacent pre-TLD characters stay informative regardless of any 'www.' prefix.\"},{\"positions\":[4,5],\"reason\":\"Captures the first two name characters of 'www.' keys, which suits prefix-clustered partitions.\"},{\"positions\":[6,-5],\"reason\":\"Probes the mid-name, which is less predictable than the name's opening letters, combined with the pre-TLD character.\"},{\"positions\":[-2,4,-5],\"reason\":\"Including the second-to-last character distinguishes .com from .de, .nl and .br suffixes and adds discrimination.\"},{\"positions\":[0,-5,-7],\"reason\":\"The first character marks the www, IP or bare-domain class, and two suffix-side name characters add spread.\"},{\"positions\":[5,-4,-6],\"reason\":\"-4 separates '.com' from two-letter TLDs, and the other two positions supply name entropy.\"},{\"positions\":[2,-5],\"reason\":\"A lightweight pair that keeps bitmap fill low while still separating keys on the pre-TLD character.\"}]}",
+    "sha256": "c706172036dea5079cd2b27d9b233cb122588c541c548c64872b1d005934f1d8",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 187925,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1484,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 840
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 840,
+      "non_thinking_output_tokens": 644,
+      "status": "received",
+      "elapsed_seconds": 20.053450957871974,
+      "validation_seconds": 0.0019893329590559006
+    },
+    "count": {
+      "condition": "B2_uniform",
+      "prompt_sha256": "bc37f4c535b24efa70c57f38f9d25da4a83a1570b0969233e5a358d5ddc20710",
+      "model": "claude-opus-5-5",
+      "input_tokens": 187925,
+      "within_budget": true,
+      "elapsed_seconds": 0.38761529233306646,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "B2_zipf": {
+    "response": "{\"candidates\":[{\"positions\":[5,-6,-5],\"reason\":\"One early-middle character plus two late name characters gives moderate cardinality and stays clear of the shared www and .com bytes.\"},{\"positions\":[4,7,-5],\"reason\":\"The first name letter after www, a mid letter and the character before the TLD balance discrimination against bitmap fill.\"},{\"positions\":[6,-7,-6],\"reason\":\"Mid-prefix and end-of-name letters separate the frequent query domains from typical stored keys.\"},{\"positions\":[3,8,-6,-4],\"reason\":\"Position 3 captures the www-dot pattern and -4 the TLD dot, while 8 and -6 add discriminating letters.\"},{\"positions\":[5,9,-5],\"reason\":\"Three high-entropy interior characters should yield roughly a few thousand distinct tuples per partition.\"},{\"positions\":[2,6,-7,-5],\"reason\":\"Position 2 splits www from non-www keys, and the three name letters add selectivity.\"},{\"positions\":[4,6,-6],\"reason\":\"Compact projection on name letters keeps saturation lower while still distinguishing the frequent query hosts.\"},{\"positions\":[7,-8,-5,-2],\"reason\":\"Interior letters combined with a TLD character help separate .co.uk and .it queries from .com-heavy partitions.\"},{\"positions\":[1,5,-6],\"reason\":\"Low-cardinality prefix signal plus two name letters gives a coarse tuple with a low fill rate.\"},{\"positions\":[6,10,-4],\"reason\":\"Two interior letters plus the TLD-length indicator at -4 keep the tuple count moderate.\"},{\"positions\":[3,7,-7,-3],\"reason\":\"The dot pattern at 3 and -3 encodes key structure, and 7 and -7 add letter entropy.\"},{\"positions\":[5,8,-6,-2],\"reason\":\"Four mixed positions give higher discrimination at the cost of more bitmap saturation.\"}]}",
+    "sha256": "dcacb788d89e4f0ba912d455b870f2345d8493527ba33941b96c2ab69dabf830",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 188354,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2081,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 1416
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 1416,
+      "non_thinking_output_tokens": 665,
+      "status": "received",
+      "elapsed_seconds": 20.46021862467751,
+      "validation_seconds": 0.004062207881361246
+    },
+    "count": {
+      "condition": "B2_zipf",
+      "prompt_sha256": "66b68a0dd285df95789a27a562161be7e9aab0e0997135330ed8afe361974004",
+      "model": "claude-opus-5-5",
+      "input_tokens": 188354,
+      "within_budget": true,
+      "elapsed_seconds": 0.26013766694813967,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "B3_uniform": {
+    "response": "{\"candidates\":[{\"positions\":[4,5,6,7,-8,-7,-6,-5],\"reason\":\"Uses the high-entropy characters after 'www.' and before the TLD, so nearly every key gets a unique tuple, which pruning favors when partitions hold up to 8000 keys.\"},{\"positions\":[0,4,5,6,-7,-6,-5,-4],\"reason\":\"Position 0 separates www from non-www keys, and the tail window also captures TLD-boundary dots.\"},{\"positions\":[1,4,5,6,7,-7,-6,-5],\"reason\":\"Position 1 tells IP, www and other prefixes apart, and the mid-start and pre-suffix characters add discrimination.\"},{\"positions\":[3,4,5,6,-8,-7,-6,-5],\"reason\":\"Position 3 marks the 'www.' dot boundary, alongside the domain-start and domain-end characters.\"},{\"positions\":[4,5,6,8,-9,-7,-6,-5],\"reason\":\"Spreads positions a little wider to reduce correlation between neighbouring characters inside words.\"},{\"positions\":[0,2,4,5,6,-7,-6,-5],\"reason\":\"Mixes coarse prefix-class positions with informative middle characters to keep tuples near-distinct.\"},{\"positions\":[4,5,6,7,8,-7,-6,-5],\"reason\":\"Weights the start window more heavily, since domain names begin with diverse words.\"},{\"positions\":[2,4,5,6,7,-6,-5,-1],\"reason\":\"The last character distinguishes .com, .de, .nl and other TLDs while the middle characters supply entropy.\"},{\"positions\":[4,5,6,-8,-7,-6,-5,-1],\"reason\":\"Weights the end of the domain name more heavily and keeps the TLD's final letter to separate suffix families.\"},{\"positions\":[0,4,5,6,7,8,-6,-5],\"reason\":\"A long start window after the prefix marker captures the most distinctive word fragments.\"},{\"positions\":[3,4,5,6,7,-6,-5,-4],\"reason\":\"Covers both boundary dots and the core characters for discrimination across short and long keys.\"},{\"positions\":[4,6,8,10,-10,-8,-6,-5],\"reason\":\"Sparse sampling over a wider span lowers adjacency correlation and still distinguishes long hosts.\"}]}",
+    "sha256": "a0e9d36ad84e96ce280159e55cb783b73041e1e73047b493dbfc6700fe0dfa7f",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 189148,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2688,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 1892
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 1892,
+      "non_thinking_output_tokens": 796,
+      "status": "received",
+      "elapsed_seconds": 30.60167579073459,
+      "validation_seconds": 0.002139624673873186
+    },
+    "count": {
+      "condition": "B3_uniform",
+      "prompt_sha256": "05fc900c1396493de5591ad6b680da38d1cb503af8fd7f8f3a4c4cb1914a3270",
+      "model": "claude-opus-5-5",
+      "input_tokens": 189148,
+      "within_budget": true,
+      "elapsed_seconds": 0.7100269580259919,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "B3_zipf": {
+    "response": "{\"candidates\":[{\"positions\":[4,5,6,-7,-6,-5],\"reason\":\"Uses the name characters just after a www. prefix and just before a short TLD, which vary most across hosts.\"},{\"positions\":[4,6,-6,-5],\"reason\":\"Uses fewer, spaced-out characters to limit how many distinct bits each partition sets while keeping discrimination.\"},{\"positions\":[1,4,5,-6,-5],\"reason\":\"Position 1 separates www keys from non-www keys, and the other positions capture name variation.\"},{\"positions\":[3,4,5,-6,-5,-4],\"reason\":\"The dot at position 3 marks the www. prefix and -4 separates .com from .co.uk-style suffixes; the rest add entropy.\"},{\"positions\":[4,5,-6,-5,-1],\"reason\":\"The last character cheaply separates the TLD family, alongside high-entropy name characters.\"},{\"positions\":[0,4,7,-7,-5],\"reason\":\"Mixes the first character with mid-prefix and pre-suffix characters for broad coverage of short and long keys.\"},{\"positions\":[5,7,-8,-6],\"reason\":\"Skips some neighbouring characters to reduce correlation between the selected positions.\"},{\"positions\":[4,5,6,7],\"reason\":\"Captures the start of the name after www., where the dominant www query keys differ most.\"},{\"positions\":[-8,-7,-6,-5],\"reason\":\"Captures the end of the name before a .com-style suffix, which is independent of whether the key has a www prefix.\"},{\"positions\":[2,4,6,-7,-5,-2],\"reason\":\"Interleaved positions from both ends add TLD awareness through -2 while keeping name entropy.\"},{\"positions\":[4,8,12,-9,-5],\"reason\":\"Wider spacing reaches deeper into long names, and missing symbols on short keys encode length.\"},{\"positions\":[3,5,9,-10,-6,-4],\"reason\":\"Combines structural dot markers with spread-out name characters to balance discrimination against bitmap saturation.\"}]}",
+    "sha256": "95b5a8a375237f067ade1d79f1037cde8050653293d4ee1665886b9ea6a4dd50",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 189566,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3080,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 2392
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 2392,
+      "non_thinking_output_tokens": 688,
+      "status": "received",
+      "elapsed_seconds": 35.551117999944836,
+      "validation_seconds": 0.0008667092770338058
+    },
+    "count": {
+      "condition": "B3_zipf",
+      "prompt_sha256": "85eafdc9d60bbc7cdc6cd26e8e3488ef9118ebd56d5f57385ee58c9436defb27",
+      "model": "claude-opus-5-5",
+      "input_tokens": 189566,
+      "within_budget": true,
+      "elapsed_seconds": 0.6756179579533637,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "C1_uniform": {
+    "response": "{\"candidates\":[\n{\"positions\":[-6,-5],\"reason\":\"The last two characters of the second-level label before a .com-style suffix vary moderately, so the bitmap stays sparse while still separating partitions.\"},\n{\"positions\":[0,-6,-5],\"reason\":\"Adding the first character separates www-prefixed keys from bare domains and IP addresses on top of the tail-label pair.\"},\n{\"positions\":[4,5],\"reason\":\"For www-prefixed keys these are the first characters of the actual name, and the tuple space stays small enough to avoid saturation.\"},\n{\"positions\":[-6,-5,-1],\"reason\":\"The TLD's last character adds cheap discrimination between com, de, nl and other suffixes alongside the label-tail pair.\"},\n{\"positions\":[1,-5],\"reason\":\"Pairing the second character with the label-final character gives moderate cardinality that mixes prefix and suffix information.\"},\n{\"positions\":[2,-6,-5],\"reason\":\"Position 2 distinguishes www keys from bare names and adds a varied character for others, with only moderate tuple growth.\"},\n{\"positions\":[3,-5],\"reason\":\"Position 3 is a dot for www keys and a name character otherwise, giving a low-entropy split combined with the label end.\"},\n{\"positions\":[0,1,-5],\"reason\":\"The first two characters capture www versus digits versus letters cheaply and are combined with one discriminative tail character.\"},\n{\"positions\":[5,-5,-2],\"reason\":\"A mid-name character, the label end and the TLD's second-to-last character spread information while avoiding redundant suffix bytes.\"},\n{\"positions\":[6,-4],\"reason\":\"Position -4 is a dot for .com but a name character for two-letter TLDs, which pairs well with a mid-string character.\"},\n{\"positions\":[1,2,-5,-1],\"reason\":\"Low-entropy prefix and TLD bytes plus one varied tail byte balance discrimination against the 4096-bit budget.\"},\n{\"positions\":[-7,-6,-5],\"reason\":\"Three consecutive label-tail characters give strong discrimination and are a higher-cardinality option to test against saturation.\"}\n]}",
+    "sha256": "c662917347a075e2ef5eb2abeb5d8f17a2d3c4a4576fc9316d405bbd2613e83e",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 47967,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1840,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 1122
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 1122,
+      "non_thinking_output_tokens": 718,
+      "status": "received",
+      "elapsed_seconds": 20.841652917210013,
+      "validation_seconds": 0.001194625161588192
+    },
+    "count": {
+      "condition": "C1_uniform",
+      "prompt_sha256": "4229e41f9095fca3f001171951618f97e50d44cd9c3557f7d908f99b212cb851",
+      "model": "claude-opus-5-5",
+      "input_tokens": 47967,
+      "within_budget": true,
+      "elapsed_seconds": 0.29053870774805546,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "C1_zipf": {
+    "response": "{\"candidates\":[{\"positions\":[4,5,-5],\"reason\":\"Pairs the first name characters after a www prefix with a late-name character to keep distinct tuples moderate.\"},{\"positions\":[4,6,-6,-5],\"reason\":\"Mixes early name letters with characters just before the TLD to separate common hot queries like mandalabookpoint.\"},{\"positions\":[5,6,-6],\"reason\":\"Skips the often-constant www region and uses a compact three-symbol projection to limit bitmap saturation.\"},{\"positions\":[0,4,5,-5],\"reason\":\"Position 0 separates www-prefixed keys from others while the name and end characters add discrimination.\"},{\"positions\":[3,5,-6,-4],\"reason\":\"Position -4 captures TLD shape such as .com versus .co.uk, combined with name characters.\"},{\"positions\":[4,-7,-5,-1],\"reason\":\"Position -1 encodes the TLD's last letter, while the other positions cover name characters from both ends.\"},{\"positions\":[2,5,7,-6],\"reason\":\"Spreads positions across the prefix and middle of the name to diversify discrimination with moderate cardinality.\"},{\"positions\":[6,7,-5],\"reason\":\"Mid-name characters plus one end character give a low-cardinality projection that rarely collides with hot query tuples.\"},{\"positions\":[4,5,6,-2],\"reason\":\"Three consecutive name characters plus the second-to-last TLD character balance specificity against fill.\"},{\"positions\":[0,5,-6,-3],\"reason\":\"Position 0 distinguishes www-prefixed keys, and position -3 separates two-letter from three-letter TLDs.\"},{\"positions\":[1,4,-6,-5],\"reason\":\"Position 1 distinguishes www and IP-style keys, while the other positions add name and suffix detail.\"},{\"positions\":[4,7,-8,-5,-1],\"reason\":\"A higher-discrimination five-position option for partitions whose keys share many prefixes.\"}]}",
+    "sha256": "d79ee380a16027bfd6632248d54577d98b2d7317e4e49b49509e6b66790908d0",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 47752,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1976,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 1313
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 1313,
+      "non_thinking_output_tokens": 663,
+      "status": "received",
+      "elapsed_seconds": 19.70731837488711,
+      "validation_seconds": 0.0017225411720573902
+    },
+    "count": {
+      "condition": "C1_zipf",
+      "prompt_sha256": "09938a64e649ca5f04598aea4222eb7e818f47d858f1f2c2a6fbd1e0ea7bcdbc",
+      "model": "claude-opus-5-5",
+      "input_tokens": 47752,
+      "within_budget": true,
+      "elapsed_seconds": 0.25365712493658066,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "C3_uniform": {
+    "response": "{\"candidates\":[\n{\"positions\":[4,5,-5],\"reason\":\"Two characters after a typical www prefix plus one before the TLD give moderate cardinality and low saturation.\"},\n{\"positions\":[5,6,-6],\"reason\":\"Shifted mid-name characters combined with a pre-suffix character avoid the common www and com bytes.\"},\n{\"positions\":[-7,-6,-5],\"reason\":\"The end of the domain name before short TLDs is varied, and the triple stays in a moderate distinct range.\"},\n{\"positions\":[4,-6,-5],\"reason\":\"Combines the first name character after www with the last two name characters for good spread.\"},\n{\"positions\":[5,-6,-4],\"reason\":\"Mixes a middle character with the boundary near the TLD dot, which also helps distinguish IP strings.\"},\n{\"positions\":[3,4,5],\"reason\":\"Captures the dot after www or the early name characters, giving a contrast between prefixed and bare domains.\"},\n{\"positions\":[4,5,6],\"reason\":\"A name-start trigram that is discriminative, at some saturation risk.\"},\n{\"positions\":[6,7],\"reason\":\"A low-cardinality bigram keeps the bitmap sparse while still varying across names.\"},\n{\"positions\":[0,5,-5],\"reason\":\"The first character separates www, digits and letters, while middle and end characters add variety.\"},\n{\"positions\":[2,6,-7],\"reason\":\"Spread-out positions reduce correlation between the selected characters.\"},\n{\"positions\":[7,8,-5],\"reason\":\"Deeper name characters are often missing on short keys, adding a distinct symbol-128 signal.\"},\n{\"positions\":[5,-5],\"reason\":\"A minimal pair that keeps fill low for dense partitions.\"}\n]}",
+    "sha256": "39f6ca3043615d01d566c67d0cb26ed4da3ec0838cc312961c84e5c7a13400fd",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 374219,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1373,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 792
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 792,
+      "non_thinking_output_tokens": 581,
+      "status": "received",
+      "elapsed_seconds": 25.118901167064905,
+      "validation_seconds": 0.001503082923591137
+    },
+    "count": {
+      "condition": "C3_uniform",
+      "prompt_sha256": "3ed61308820744f3d4c31cf9248c7288077786849ba6d8fe5bfa398a79e9e99b",
+      "model": "claude-opus-5-5",
+      "input_tokens": 374219,
+      "within_budget": true,
+      "elapsed_seconds": 0.563436834141612,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "C3_zipf": {
+    "response": "{\"candidates\":[{\"positions\":[5,-6,-5],\"reason\":\"One early domain character plus the two characters before a typical TLD keeps distinct tuples moderate.\"},{\"positions\":[6,-6],\"reason\":\"A low-cardinality pair limits bitmap saturation while still separating common domain shapes.\"},{\"positions\":[4,-5],\"reason\":\"The first label character after www plus the last character before .com gives a cheap, discriminative pair.\"},{\"positions\":[3,7,-6],\"reason\":\"Position 3 separates www-prefixed keys from others, and two inner characters add discrimination.\"},{\"positions\":[7,-7,-5],\"reason\":\"Mid-label characters target rare letters in the dominant query key while keeping the tuple count moderate.\"},{\"positions\":[2,6,-5],\"reason\":\"Position 2 flags the www prefix and two content characters add selectivity.\"},{\"positions\":[5,9,-6],\"reason\":\"Spread-out positions capture label structure, and missing symbols help separate short keys.\"},{\"positions\":[8,-6,-5],\"reason\":\"A deeper interior character plus the SLD ending discriminates long hostnames.\"},{\"positions\":[6,-6,-1],\"reason\":\"The final TLD character separates country domains such as .uk, .it and .de from .com.\"},{\"positions\":[4,8,-7,-5],\"reason\":\"A four-character projection gives higher discrimination at the cost of more saturation.\"},{\"positions\":[10,-6],\"reason\":\"Position 10 often falls in the label tail or is missing on short keys, which separates key lengths cheaply.\"},{\"positions\":[3,6,-6,-4],\"reason\":\"Prefix and TLD-boundary characters with one interior letter balance discrimination against fill.\"}]}",
+    "sha256": "1947126d7849bc626b04e8aa4c3c0ee98c46bbd97a0224c2f8dbdf27d26c9f76",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 376360,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2515,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 1934
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 1934,
+      "non_thinking_output_tokens": 581,
+      "status": "received",
+      "elapsed_seconds": 32.47610441595316,
+      "validation_seconds": 0.0023232921957969666
+    },
+    "count": {
+      "condition": "C3_zipf",
+      "prompt_sha256": "e92667eaf58b3171fcf8595cfe343c4cd2c4b371b902e09525d740b0796b02cc",
+      "model": "claude-opus-5-5",
+      "input_tokens": 376360,
+      "within_budget": true,
+      "elapsed_seconds": 0.5568185416050255,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "C4_uniform": {
+    "response": "{\"candidates\":[{\"positions\":[-6,-5],\"reason\":\"Last two letters of the domain name before a short TLD give moderate cardinality with low bitmap saturation.\"},{\"positions\":[-7,-6,-5],\"reason\":\"Three consecutive name-ending characters increase discrimination, though they risk moderate saturation.\"},{\"positions\":[4,-6,-5],\"reason\":\"Mixing a near-start character with two name-ending characters gives fairly independent symbols.\"},{\"positions\":[-6,-5,-4],\"reason\":\"Adds the TLD boundary character to separate .com names from .de, .nl and similar endings.\"},{\"positions\":[5,-5],\"reason\":\"A cheap pair combining an early body character with a late name character keeps the fill rate low.\"},{\"positions\":[4,5,-5],\"reason\":\"Two early body characters after a possible www prefix plus one ending character balance spread and fill.\"},{\"positions\":[-8,-6,-5],\"reason\":\"Skipping a position reduces correlation between adjacent letters while keeping the triple size bounded.\"},{\"positions\":[1,-6],\"reason\":\"Second character separates www from bare domains and IPs, paired with a name-ending letter.\"},{\"positions\":[-5,-3],\"reason\":\"Name-ending letter plus a TLD letter captures both domain body and TLD variety.\"},{\"positions\":[6,-7,-5],\"reason\":\"Spread-out positions give independent symbols with moderate tuple cardinality.\"},{\"positions\":[-9,-5],\"reason\":\"A wider-gap pair from the domain tail keeps the bitmap sparse but discriminative.\"},{\"positions\":[1,-6,-5],\"reason\":\"Prefix type indicator plus two ending letters adds structure to the strong tail pair.\"}]}",
+    "sha256": "348d9e3b79e69505b487df9305088bd41a485938c8e08aac9b8d673efd77c0d7",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 747370,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1582,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 994
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 994,
+      "non_thinking_output_tokens": 588,
+      "status": "received",
+      "elapsed_seconds": 36.346221666783094,
+      "validation_seconds": 0.0015467498451471329
+    },
+    "count": {
+      "condition": "C4_uniform",
+      "prompt_sha256": "7b3a9b2625653b0024e6ea6c570764856d8586cab4d01c10b49ae07d5135999d",
+      "model": "claude-opus-5-5",
+      "input_tokens": 747370,
+      "within_budget": true,
+      "elapsed_seconds": 0.5207459582015872,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "C4_zipf": {
+    "response": "{\"candidates\":[{\"positions\":[4,-5,-6],\"reason\":\"Combines the domain start after 'www.' with the last two letters before the TLD for strong discrimination at moderate cardinality.\"},{\"positions\":[0,4,-5],\"reason\":\"Adds the www-or-not first character to the domain-start and pre-TLD characters.\"},{\"positions\":[4,5,-5],\"reason\":\"Uses two domain-start characters plus the character just before the TLD to separate the frequent query names.\"},{\"positions\":[-5,-6,-7],\"reason\":\"Takes the tail of the domain name before short TLDs, which varies widely across hosts.\"},{\"positions\":[4,-5],\"reason\":\"Two high-entropy characters keep bitmap fill low while still separating most hosts.\"},{\"positions\":[5,-6],\"reason\":\"An alternative two-character projection offset from the most common positions to reduce collisions.\"},{\"positions\":[1,5,-6],\"reason\":\"Spreads the sampled characters across the key to capture both prefix and suffix variation.\"},{\"positions\":[4,5,-5,-6],\"reason\":\"A four-character tuple for higher discrimination, at the cost of more bitmap saturation.\"},{\"positions\":[0,1,-5,-6],\"reason\":\"Prefix characters handle non-www keys while suffix characters capture the domain ending.\"},{\"positions\":[2,6,-4,-7],\"reason\":\"Interleaved positions sample a different part of the key to give a diverse alternative.\"},{\"positions\":[4,-1,-5],\"reason\":\"Including the last character separates TLD families such as com, nl, de, and uk cheaply.\"},{\"positions\":[6,-6],\"reason\":\"A low-cardinality pair using mid-domain characters to keep bitmap fill sparse.\"}]}",
+    "sha256": "c0ac96d1c9ebf4a5d2f60a1754866419b3c2e7426bccd409d93072ae58f47e0d",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 751159,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1620,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 1031
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 1031,
+      "non_thinking_output_tokens": 589,
+      "status": "received",
+      "elapsed_seconds": 19.743920541834086,
+      "validation_seconds": 0.0012696669436991215
+    },
+    "count": {
+      "condition": "C4_zipf",
+      "prompt_sha256": "c8ec092aff5ce98f36c9c47762d94749063d13ce1c0dcaf619d6bd31692efdbb",
+      "model": "claude-opus-5-5",
+      "input_tokens": 751159,
+      "within_budget": true,
+      "elapsed_seconds": 0.6198632498271763,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3-96_r01": {
+    "response": "{\"candidates\":[{\"positions\":[0,1,2,3,-1],\"reason\":\"Leading characters separate domains and IPv4 first octets, and the last character adds a little suffix discrimination.\"},{\"positions\":[0,1,2,-2,-1],\"reason\":\"Mixes the prefix with the two final characters so that per-partition distinct tuples stay moderate.\"},{\"positions\":[-3,-2,-1],\"reason\":\"A suffix-only projection captures TLD and file-extension endings with low cardinality to limit saturation.\"},{\"positions\":[0,4,8,-2,-1],\"reason\":\"Sparse prefix sampling reaches past URL schemes while the suffix pair discriminates endings.\"},{\"positions\":[8,9,10,11,12],\"reason\":\"Targets the hostname region just after http:// or https://, where URLs begin to vary.\"},{\"positions\":[3,7,11,-1],\"reason\":\"Strided positions cover IPv4 octet boundaries and post-scheme URL characters at modest cardinality.\"},{\"positions\":[0,1,-2,-1],\"reason\":\"A compact four-position tuple favors low saturation while keeping start and end discrimination.\"},{\"positions\":[0,5,9,12,-4,-1],\"reason\":\"Spreads probes across scheme, host start and TLD region to increase cross-partition selectivity.\"},{\"positions\":[-6,-5,-4,-3,-2,-1],\"reason\":\"A longer suffix window distinguishes domain endings and URL paths, useful when partitions cluster by suffix.\"},{\"positions\":[2,6,10,14,-1],\"reason\":\"Even striding through the first sixteen characters handles mixed key types with balanced cardinality.\"},{\"positions\":[5,8,11,13,15,-5,-1],\"reason\":\"High discrimination suits range-clustered partitions, where prefix positions stay near-constant within a partition.\"},{\"positions\":[0,2,4,-3,-1],\"reason\":\"Alternating prefix positions plus sparse suffix positions trade discrimination against bitmap fill.\"}]}",
+    "sha256": "40c384335e9861fdfa13c41c0430bd6c9bde6c5c34b64409ef6d59aa1ae8b27c",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1596,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 912
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 912,
+      "non_thinking_output_tokens": 684,
+      "status": "received",
+      "elapsed_seconds": 15.747397791594267,
+      "validation_seconds": 0.001905541867017746
+    },
+    "count": {
+      "condition": "A3-96_r01",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.35987537493929267,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3-96_r02": {
+    "response": "{\"candidates\":[{\"positions\":[0,-1],\"reason\":\"Pairs the leading character with the final character, giving modest diversity and low saturation.\"},{\"positions\":[-2,-1],\"reason\":\"The last two characters separate TLD endings, path tails and IPv4 final octet digits.\"},{\"positions\":[0,-2,-1],\"reason\":\"Adds the first character to the tail pair for more discrimination while keeping cardinality moderate.\"},{\"positions\":[-3,-2,-1],\"reason\":\"A three-character suffix captures TLDs and octet endings but risks higher bitmap fill.\"},{\"positions\":[0,1,-1],\"reason\":\"A short prefix plus the last character separates URLs, domains and IPs with moderate tuple counts.\"},{\"positions\":[8,-1],\"reason\":\"Position 8 often falls inside the hostname after a URL scheme, so pairing it with the final character adds discrimination.\"},{\"positions\":[7,8,-1],\"reason\":\"Covers the hostname start for both http and https URLs and adds the final character.\"},{\"positions\":[4,8,-1],\"reason\":\"Position 4 separates http from https, position 8 samples the hostname, and the final character varies the tuple.\"},{\"positions\":[1,-2],\"reason\":\"Two weakly correlated mid-entropy positions keep distinct tuples well below the bitmap capacity.\"},{\"positions\":[0,2,-1],\"reason\":\"Skipping position 1 reduces prefix correlation while bounding the tuple count.\"},{\"positions\":[3,-4,-1],\"reason\":\"Samples the interior near both ends, catching dots in IPv4s and TLD boundaries.\"},{\"positions\":[0,1,2],\"reason\":\"A pure three-character prefix suits partitions that align with lexicographic key ranges.\"}]}",
+    "sha256": "948fbc0f7b28712136b616b6210949ba4d6f9490a3ca93011eaedcfd3b541cae",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1228,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 634
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 634,
+      "non_thinking_output_tokens": 594,
+      "status": "received",
+      "elapsed_seconds": 12.431168457958847,
+      "validation_seconds": 0.0023295413702726364
+    },
+    "count": {
+      "condition": "A3-96_r02",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.20741641707718372,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3-96_r03": {
+    "response": "{\"candidates\":[{\"positions\":[0,1,2],\"reason\":\"A leading trigram separates domains and IPv4 octets and prunes strongly if partitions cluster by prefix.\"},{\"positions\":[8,9],\"reason\":\"These two characters cover the host start after URL schemes and add mid-string variety for domains and IPs, keeping the distinct-tuple count moderate.\"},{\"positions\":[-3,-2,-1],\"reason\":\"The suffix captures TLDs, file extensions and final IP digits with limited cardinality, which avoids saturation.\"},{\"positions\":[4,-2,-1],\"reason\":\"Position 4 tells http from https and is mixed with the final two characters for cheap extra discrimination.\"},{\"positions\":[0,-4,-1],\"reason\":\"The first character plus suffix anchors combine independent low-entropy signals so the bitmap stays sparse.\"},{\"positions\":[7,8,-3],\"reason\":\"The host-start region pairs with a TLD character to balance projection entropy against bitmap fill.\"},{\"positions\":[1,3,-5],\"reason\":\"Spread positions catch IPv4 dot placement and domain shape with moderate cardinality.\"},{\"positions\":[2,6,-4,-2],\"reason\":\"Four spaced positions include low-entropy scheme bytes, so discrimination rises without much saturation.\"},{\"positions\":[10,12,-7],\"reason\":\"Mid-string positions plus an interior suffix character distinguish long URLs, while missing symbols mark short keys.\"},{\"positions\":[5,9,-6,-3],\"reason\":\"This mixes scheme-boundary, host and path-end characters into a diverse but bounded tuple space.\"},{\"positions\":[0,-1],\"reason\":\"The minimal first-and-last pair keeps very few distinct tuples per partition for low false-positive fill.\"},{\"positions\":[3,11,-8,-1],\"reason\":\"Wide coverage across prefix, body and tail suits mixed key types, with missing-position handling separating short keys.\"}]}",
+    "sha256": "7c644193235b0d246005fb97af06e698da422d393b1eff850322c8adfe59f38e",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1348,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 682
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 682,
+      "non_thinking_output_tokens": 666,
+      "status": "received",
+      "elapsed_seconds": 14.462755749933422,
+      "validation_seconds": 0.0014447499997913837
+    },
+    "count": {
+      "condition": "A3-96_r03",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.20899812458083034,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3-96_r04": {
+    "response": "{\"candidates\":[{\"positions\":[0,-1],\"reason\":\"The first and last characters separate URLs, domains and IPs, with only a modest number of distinct tuples.\"},{\"positions\":[0,1],\"reason\":\"A two-character prefix is discriminative if partitions cluster by key prefix and should stay well below saturation.\"},{\"positions\":[-2,-1],\"reason\":\"The last two characters capture TLD endings, IP final octets and URL path tails at moderate cardinality.\"},{\"positions\":[0,-2],\"reason\":\"Pairing the leading type character with the second-to-last character avoids the low-entropy final slash or TLD letter.\"},{\"positions\":[1,-1],\"reason\":\"The second character varies more than the first for domains and IPs, while the last character adds suffix discrimination.\"},{\"positions\":[0,1,-1],\"reason\":\"Adding the last character to a two-character prefix sharpens discrimination while keeping saturation moderate in prefix-clustered partitions.\"},{\"positions\":[4,-1],\"reason\":\"Position 4 separates http from https and varies in domains and IPs, and the last character adds tail entropy.\"},{\"positions\":[8,-2,-1],\"reason\":\"Position 8 reaches into the URL host after the scheme, combined with a two-character suffix.\"},{\"positions\":[0,1,2],\"reason\":\"A three-character prefix gives strong pruning when partitions follow sorted key ranges.\"},{\"positions\":[-3,-1],\"reason\":\"Skipping one suffix character reduces correlation between TLD letters and IP digits.\"},{\"positions\":[0,7,-1],\"reason\":\"Position 7 often holds the first host character of http URLs or an IP octet digit, combined with the start and end characters.\"},{\"positions\":[-5,-2],\"reason\":\"Two spaced suffix characters reach past common TLDs into domain labels without excessive cardinality.\"}]}",
+    "sha256": "cedaa0759d4e66174badc770207697216ace1390d4b4fa55f5996f641bb00695",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1406,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 784
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 784,
+      "non_thinking_output_tokens": 622,
+      "status": "received",
+      "elapsed_seconds": 13.71272712526843,
+      "validation_seconds": 0.0015002917498350143
+    },
+    "count": {
+      "condition": "A3-96_r04",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.25246433401480317,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3-96_r05": {
+    "response": "{\"candidates\":[{\"positions\":[0,-1],\"reason\":\"A minimal tuple that pairs the leading character with the final character keeps bitmap saturation very low.\"},{\"positions\":[0,1,-1],\"reason\":\"Two leading characters plus the last character separate the URL, domain and IP families at moderate cardinality.\"},{\"positions\":[0,-2,-1],\"reason\":\"The leading character and a two-character TLD-like suffix give a compact projection with low saturation.\"},{\"positions\":[-4,-3,-2,-1],\"reason\":\"Suffix characters capture TLDs, path endings and the final IPv4 octet while keeping distinct tuples moderate.\"},{\"positions\":[0,4,-2,-1],\"reason\":\"Position 4 separates http from https and splits IPv4 octets, while the suffix adds discrimination.\"},{\"positions\":[2,3,-2,-1],\"reason\":\"Inner prefix characters vary more than position 0 for domains and IPs, and the suffix adds discrimination.\"},{\"positions\":[0,8,-1],\"reason\":\"Position 8 lands just past a URL scheme or deep inside short keys, adding discrimination without many symbols.\"},{\"positions\":[1,9,-3,-1],\"reason\":\"A mixed spread of interior and suffix positions balances discrimination against bitmap fill.\"},{\"positions\":[0,15,-16,-1],\"reason\":\"Missing-symbol hits at positions 15 and -16 encode coarse length, combined with the first and last characters.\"},{\"positions\":[0,10,-6,-2],\"reason\":\"Scattered positions sample host and path regions independently to reduce correlation between selected characters.\"},{\"positions\":[0,1,2,3],\"reason\":\"A pure prefix projection suits partitions that are sorted or clustered by key prefix.\"},{\"positions\":[0,5,12,-3,-1],\"reason\":\"A higher-discrimination tuple suits partitions whose keys share structure, though it risks more saturation.\"}]}",
+    "sha256": "5ef5feab3952514a9f6e22505e6cfedee98d4ca6bbc2de077237e0e3352a7884",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1450,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 794
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 794,
+      "non_thinking_output_tokens": 656,
+      "status": "received",
+      "elapsed_seconds": 14.682989332824945,
+      "validation_seconds": 0.0014537498354911804
+    },
+    "count": {
+      "condition": "A3-96_r05",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.29164549987763166,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3-96_r06": {
+    "response": "{\"candidates\":[{\"positions\":[8,-2,-1],\"reason\":\"Pairs the first host character after a URL scheme with high-entropy tail characters while keeping the tuple count moderate.\"},{\"positions\":[4,-3,-1],\"reason\":\"Combines the http/https or IPv4 octet boundary with suffix characters that vary across all key types.\"},{\"positions\":[5,9,-2],\"reason\":\"Mixes two early host or IP characters with one suffix character to balance discrimination and fill.\"},{\"positions\":[-6,-4,-2],\"reason\":\"Spaced tail positions capture second-level label and IP octet variation without saturating the bitmap.\"},{\"positions\":[10,-3,-1],\"reason\":\"Uses a mid-host character and two suffix symbols, including the missing marker for short keys.\"},{\"positions\":[3,-5,-2],\"reason\":\"An early character separates IPv4 keys from named keys, while tail positions add moderate entropy.\"},{\"positions\":[7,12,-1],\"reason\":\"Two host-region characters plus the last character give strong discrimination for URLs and domains.\"},{\"positions\":[-4,-3,-2,-1],\"reason\":\"A contiguous suffix block exploits TLD and final-octet structure with bounded distinct tuples.\"},{\"positions\":[0,6,-2,-1],\"reason\":\"The prefix distinguishes scheme, IPv4 and plain domains, and the tail adds per-key variability.\"},{\"positions\":[8,11,-4],\"reason\":\"Two host characters plus a pre-TLD character target domain variety at moderate saturation.\"},{\"positions\":[2,-6,-1],\"reason\":\"A low-entropy prefix anchor with two varied suffix points keeps the bitmap fill controlled.\"},{\"positions\":[9,13,-7,-2],\"reason\":\"Four spread positions give higher discrimination for partitions with fewer distinct keys.\"}]}",
+    "sha256": "9b2890ef4c6f09ab8d728c40f5836b0a4e8a4fb25368b4a1acad486b699b8b66",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1567,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 936
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 936,
+      "non_thinking_output_tokens": 631,
+      "status": "received",
+      "elapsed_seconds": 15.975683667231351,
+      "validation_seconds": 0.0014222082681953907
+    },
+    "count": {
+      "condition": "A3-96_r06",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.22159970784559846,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3-96_r07": {
+    "response": "{\"candidates\":[{\"positions\":[0,1,2],\"reason\":\"Leading characters separate domain and IP prefixes and keep the distinct-value count well below saturation.\"},{\"positions\":[0,1,2,3],\"reason\":\"A longer prefix discriminates more strongly if partitions are clustered by key order, at moderate bitmap fill.\"},{\"positions\":[0,1,-1],\"reason\":\"Combining the first two characters with the final character pairs a prefix with an ending digit or TLD letter.\"},{\"positions\":[-3,-2,-1],\"reason\":\"The suffix captures TLD and trailing-octet variation with a limited symbol space that avoids saturation.\"},{\"positions\":[8,9,-2,-1],\"reason\":\"Positions 8 and 9 reach hostname characters after an https scheme, and the suffix adds discrimination for domains and IPs.\"},{\"positions\":[0,4,8,-1],\"reason\":\"Sparse sampling spans the scheme, hostname start and ending across all three key types.\"},{\"positions\":[0,8,-4,-1],\"reason\":\"The first character, a post-scheme character and the end region balance URL and short-key discrimination.\"},{\"positions\":[2,3,9,-1],\"reason\":\"Middle-prefix characters plus a URL host character and the last character add mixed-format diversity.\"},{\"positions\":[0,1,2,3,4],\"reason\":\"A five-character prefix maximizes discrimination under prefix-clustered partitioning at the cost of higher fill.\"},{\"positions\":[5,-2],\"reason\":\"This low-cardinality pair keeps the bitmap sparse while still varying across hosts and endings.\"},{\"positions\":[0,3,7,10,-1],\"reason\":\"Wide coverage separates IP octet layouts, URL schemes with their hosts, and domain endings.\"},{\"positions\":[1,6,-3,-1],\"reason\":\"Interior and suffix characters differentiate keys that share common leading schemes.\"}]}",
+    "sha256": "2f668c4979057e5b735de250a64882b80656f438ef922061fc60ed1204ad9175",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1227,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 579
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 579,
+      "non_thinking_output_tokens": 648,
+      "status": "received",
+      "elapsed_seconds": 12.341304250061512,
+      "validation_seconds": 0.0014996249228715897
+    },
+    "count": {
+      "condition": "A3-96_r07",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.22704900009557605,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  },
+  "A3-96_r08": {
+    "response": "{\"candidates\":[{\"positions\":[8,9],\"reason\":\"Captures the first host characters after an https:// prefix, with moderate cardinality that avoids heavy saturation.\"},{\"positions\":[-6,-5],\"reason\":\"Near-end characters just before common TLDs and IP octets give variation without exploding the number of distinct tuples.\"},{\"positions\":[4,9,-5],\"reason\":\"Position 4 separates URL, domain and IP key types, and the other two add host and suffix discrimination.\"},{\"positions\":[0,8,-6],\"reason\":\"The leading character separates the key formats, while the mid and tail positions add diversity at a controlled fill rate.\"},{\"positions\":[10,11,-2],\"reason\":\"Two mid-host characters plus a tail character balance discrimination and fill for longer URLs.\"},{\"positions\":[3,12,-7],\"reason\":\"Spread positions reduce correlation between selected symbols while keeping the tuple count moderate.\"},{\"positions\":[-8,-7,-1],\"reason\":\"Tail-anchored characters suit variable-length domains and IPs, and the final character adds cheap extra entropy.\"},{\"positions\":[7,8,-4],\"reason\":\"Covers the http/https offset shift and the TLD-dot region with limited cardinality.\"},{\"positions\":[1,6,-3,-2],\"reason\":\"Several low-entropy positions combine into a mid-range tuple count that distinguishes formats and endings.\"},{\"positions\":[9,-9,-5],\"reason\":\"Mixing head-relative and tail-relative mid positions gives discrimination that is robust to key length.\"},{\"positions\":[5,11],\"reason\":\"A conservative pair with low saturation that remains informative across URLs, domains and IPv4 addresses.\"},{\"positions\":[2,13,-10],\"reason\":\"Widely separated positions add independent symbols while keeping 8,000-key partitions below heavy bitmap fill.\"}]}",
+    "sha256": "d5b6e52821b8325ec0b9115ac9c761789d3b155584ea912d43ecacda54641aad",
+    "generation": {
+      "returned_model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 624,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1443,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard",
+        "output_tokens_details": {
+          "thinking_tokens": 807
+        }
+      },
+      "stop_reason": "end_turn",
+      "thinking_tokens": 807,
+      "non_thinking_output_tokens": 636,
+      "status": "received",
+      "elapsed_seconds": 15.374296249821782,
+      "validation_seconds": 0.0011209999211132526
+    },
+    "count": {
+      "condition": "A3-96_r08",
+      "prompt_sha256": "a8a75fbad1aafa0e967afd340ce94c9ea16dc436a37b0bc9ccebe51d76e550e6",
+      "model": "claude-opus-5-5",
+      "input_tokens": 624,
+      "within_budget": true,
+      "elapsed_seconds": 0.3101196251809597,
+      "max_output_tokens": 128000,
+      "max_input_tokens": 800000,
+      "context_limit": 1000000
+    }
+  }
+}
