@@ -4,6 +4,30 @@
 
 This repository contains the experiments behind the thesis. A Joint Character Map (Joint CM) selects character positions in a string key, hashes their joint value to a single bit, and stores one bitmap per partition. An unset bit rules out the partition for an equality query. The experiments compare Joint CM with Optimized Bloom and test how much information a language model needs to propose useful positions.
 
+[Browse all 13 thesis figures](figures/README.md) · [Supplementary graphics](figures/README.md#supplementary-graphics) · [Reproduction guide](docs/reproduction.md)
+
+## Selected figures
+
+### How a partition is excluded
+
+**Figure 2.1** · The query `test.net` maps to an unset bit, so the partition can be skipped. The absent key `excellent.com` shares a tuple with `example.com`, producing a false positive.
+
+[![Two stored keys set bits 4 and 6. Lookups show a match, a false positive, and a correct exclusion.](figures/png/figure-2.1-joint-cm-construction-pruning.png)](figures/svg/figure-2.1-joint-cm-construction-pruning.svg)
+
+### Where Joint CM has an advantage
+
+**Figure 2.2** · The selected designs prune more than Optimized Bloom in 13 of 40 comparisons. The largest gain is 17.09 percentage points on Zipfian at 32,000 keys per partition and 0.512 bits per key.
+
+[![Heatmaps of the pruning advantage across five partition sizes and four bitmap budgets for Uniform and Zipfian.](figures/png/figure-2.2-pruning-advantage.png)](figures/svg/figure-2.2-pruning-advantage.svg)
+
+### How the model’s input changes the results
+
+**Figure 5.2** · On Zipfian, the best of twelve proposals reaches 23.98% pruning with raw samples, compared with 13.46% with Basic Input. Combining profiles and samples gives the highest mean. Each enriched condition has one response per workload.
+
+[![Mean and maximum pruning for four input conditions in Experiment B, with Optimized Bloom as the reference.](figures/png/figure-5.2-experiment-b-candidate-performance.png)](figures/svg/figure-5.2-experiment-b-candidate-performance.svg)
+
+[AI design workflow](figures/README.md#chapter-3) · [Chapter 5 figures](figures/README.md#chapter-5) · [SVG files](figures/svg) · [PNG files](figures/png)
+
 ## Reproduce the reported results
 
 Start in the repository root with Python 3.12. This check uses the standard library, the saved responses and the evaluation cache. It works offline without a model key, a dataset download or a Java build.

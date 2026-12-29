@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154mm" height="77.3422mm" viewBox="0 0 900 452" role="img"><title>Experiment B mean and best observed pruning rates</title>
+<rect x="0" y="0" width="900" height="452" fill="#FFFFFF" />
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#202832" text-anchor="middle">
+<rect x="175" y="13" width="22" height="17" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<text x="207" y="27" text-anchor="start">Mean</text>
+<rect x="330" y="13" width="22" height="17" fill="#087E75" />
+<text x="362" y="27" text-anchor="start">Best of 12</text>
+<line x1="530" y1="22" x2="563" y2="22" stroke="#3E679C" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:2"/>
+<text x="575" y="28" text-anchor="start">Optimized Bloom</text>
+<text x="18" y="214" transform="rotate(-90 18 214)" font-size="19">Pruning rate (%)</text>
+<text x="255" y="60" font-size="21" font-weight="bold">Uniform</text>
+<line x1="70" y1="348" x2="440" y2="348" stroke="#53616C" stroke-width="1.3" />
+<text x="58" y="354" text-anchor="end" fill="#53616C">0</text>
+<line x1="70" y1="294.4" x2="440" y2="294.4" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="300.4" text-anchor="end" fill="#53616C">5</text>
+<line x1="70" y1="240.8" x2="440" y2="240.8" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="246.8" text-anchor="end" fill="#53616C">10</text>
+<line x1="70" y1="187.2" x2="440" y2="187.2" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="193.2" text-anchor="end" fill="#53616C">15</text>
+<line x1="70" y1="133.6" x2="440" y2="133.6" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="139.6" text-anchor="end" fill="#53616C">20</text>
+<line x1="70" y1="80" x2="440" y2="80" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="86" text-anchor="end" fill="#53616C">25</text>
+<text x="116.25" y="374" font-size="17" font-weight="bold">B0</text>
+<text x="116.25" y="395" font-size="17">Basic</text>
+<text x="116.25" y="415" font-size="17">Input</text>
+<text x="208.75" y="374" font-size="17" font-weight="bold">B1</text>
+<text x="208.75" y="395" font-size="17">Profiles</text>
+<text x="301.25" y="374" font-size="17" font-weight="bold">B2</text>
+<text x="301.25" y="395" font-size="17">Raw 8K</text>
+<text x="393.75" y="374" font-size="17" font-weight="bold">B3</text>
+<text x="393.75" y="395" font-size="17">Profiles +</text>
+<text x="393.75" y="415" font-size="17">Raw 8K</text>
+<rect x="83.75" y="227.192" width="30" height="120.808" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="118.75" y="133.308" width="30" height="214.692" fill="#087E75" />
+<rect x="176.25" y="187.291" width="30" height="160.709" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="211.25" y="174.561" width="30" height="173.439" fill="#087E75" />
+<rect x="268.75" y="278.108" width="30" height="69.892" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="303.75" y="187.049" width="30" height="160.951" fill="#087E75" />
+<rect x="361.25" y="195.148" width="30" height="152.852" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="396.25" y="194.481" width="30" height="153.519" fill="#087E75" />
+<line x1="70" y1="196.306" x2="440" y2="196.306" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:4"/>
+<line x1="70" y1="196.306" x2="440" y2="196.306" stroke="#3E679C" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:2"/>
+<text x="703" y="60" font-size="21" font-weight="bold">Zipfian</text>
+<line x1="518" y1="348" x2="888" y2="348" stroke="#53616C" stroke-width="1.3" />
+<text x="506" y="354" text-anchor="end" fill="#53616C">0</text>
+<line x1="518" y1="294.4" x2="888" y2="294.4" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="300.4" text-anchor="end" fill="#53616C">5</text>
+<line x1="518" y1="240.8" x2="888" y2="240.8" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="246.8" text-anchor="end" fill="#53616C">10</text>
+<line x1="518" y1="187.2" x2="888" y2="187.2" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="193.2" text-anchor="end" fill="#53616C">15</text>
+<line x1="518" y1="133.6" x2="888" y2="133.6" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="139.6" text-anchor="end" fill="#53616C">20</text>
+<line x1="518" y1="80" x2="888" y2="80" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="86" text-anchor="end" fill="#53616C">25</text>
+<text x="564.25" y="374" font-size="17" font-weight="bold">B0</text>
+<text x="564.25" y="395" font-size="17">Basic</text>
+<text x="564.25" y="415" font-size="17">Input</text>
+<text x="656.75" y="374" font-size="17" font-weight="bold">B1</text>
+<text x="656.75" y="395" font-size="17">Profiles</text>
+<text x="749.25" y="374" font-size="17" font-weight="bold">B2</text>
+<text x="749.25" y="395" font-size="17">Raw 8K</text>
+<text x="841.75" y="374" font-size="17" font-weight="bold">B3</text>
+<text x="841.75" y="395" font-size="17">Profiles +</text>
+<text x="841.75" y="415" font-size="17">Raw 8K</text>
+<rect x="531.75" y="287.105" width="30" height="60.895" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="566.75" y="203.701" width="30" height="144.299" fill="#087E75" />
+<rect x="624.25" y="227.14" width="30" height="120.86" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="659.25" y="98.607" width="30" height="249.393" fill="#087E75" />
+<rect x="716.75" y="231.378" width="30" height="116.622" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="751.75" y="90.905" width="30" height="257.095" fill="#087E75" />
+<rect x="809.25" y="204.853" width="30" height="143.147" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="844.25" y="170.112" width="30" height="177.888" fill="#087E75" />
+<line x1="518" y1="192.366" x2="888" y2="192.366" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:4"/>
+<line x1="518" y1="192.366" x2="888" y2="192.366" stroke="#3E679C" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:2"/>
+</g></svg>

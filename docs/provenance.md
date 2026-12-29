@@ -20,8 +20,9 @@ The preliminary Java sources come from the original sweep commit. This preserves
 
 - The archive contains the 29 final response texts, their individual SHA-256 digests, token counts, timing and stop metadata. The records are grouped in responses.json. Provider message IDs, raw API streams, redundant token API responses and absolute local data paths are omitted. The configuration uses a relative data directory.
 - Prompt hashes are retained. The raw prompt bodies, raw sample files and full Shalla data are omitted. The staging command reconstructs the prompt bodies from verified inputs.
-- The evaluation cache, report CSVs, profiling measurements, JMH iteration tables, runtime summaries and candidate data retain their original bytes. Intermediate evaluation batches, machine-specific command logs, old workflows, generated plot copies, unrelated experiments and presentation materials are omitted.
-- The replot regression test reads the bundled archive. It checks the exact 22 diagnostic PNG filenames, including the four added by A3-96. The historical assertion of 18 predated the extension. These PNGs serve a different purpose from the 13 thesis SVGs.
+- The evaluation cache, report CSVs, profiling measurements, JMH iteration tables, runtime summaries and candidate data retain their original bytes. Intermediate evaluation batches, machine-specific command logs, old workflows, redundant diagnostic plot copies, unrelated experiments and presentation materials are omitted.
+- The replot regression test reads the bundled archive. It checks the exact 22 diagnostic PNG filenames, including the four added by A3-96. The historical assertion of 18 predated the extension. These PNGs serve a different purpose from the [figure gallery](../figures/README.md).
+- The gallery follows thesis V1.2 numbering. It includes the experimental plots, conceptual diagrams and corresponding TikZ sources. The current Figure 3.1 was rendered directly from its revised TikZ source. The other three conceptual SVGs come from the thesis materials snapshot at 0fabfc068dee0df178dfdc7a1b346a43fce5985c.
 - This migration adds the reproduction commands, score comparison, smoke check, and navigation guides. The original experiment settings, measurements and scoring rules are preserved.
 
 ## Checks during migration

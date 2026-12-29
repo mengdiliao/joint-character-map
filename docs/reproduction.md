@@ -13,7 +13,7 @@ The first command requires only Python 3.12. It checks the fixed designs and sel
 
 Twelve CSVs must match byte for byte. The two design overhead tables measure the time spent ranking winners on every invocation. The check compares the underlying records and validates ranking times and both derived totals separately. Floating-point sums for construction and pruning allow a relative tolerance of 1e-12. Neither the stored measurements nor the reported thesis values are overwritten.
 
-The second command requires Node.js 18+ and uses the seven scripts in [figures/source](../figures/source). It verifies all 13 SVGs against [the original Git blob IDs](../figures/svg-blobs.json). These are the experimental plots. Conceptual illustrations and the typeset LaTeX figures are outside this repository.
+The second command requires Node.js 18+ and uses the seven scripts in [figures/source](../figures/source). It verifies all 13 SVGs against [the original Git blob IDs](../figures/svg-blobs.json). This set covers 11 numbered plots and two supplementary plots. The [figure gallery](../figures/README.md) also contains the four conceptual diagrams, PNG previews and TikZ sources. To export the entire gallery, see [Rebuild the gallery](../figures/README.md#rebuild-the-gallery).
 
 ## 2. Run local tests
 

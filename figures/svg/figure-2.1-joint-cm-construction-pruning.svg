@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Joint Character Map construction and query-time pruning using a computed eight-bit bitmap">
+<rect width="900" height="540" fill="#FFFFFF"/>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8Z" fill="#53616C"/></marker></defs>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#202832" text-anchor="middle">
+<text x="450" y="25" font-size="19">Shared configuration: S = (0, 1, −2, −1); m = 8 bits</text>
+<rect x="12" y="39" width="876" height="81" rx="5" fill="#F7F9FA" stroke="#AEBDCC"/>
+<text x="151" y="61" font-size="16" fill="#53616C">Full key (example)</text>
+<g font-family="DejaVu Sans Mono, monospace" font-size="22" text-anchor="start"><text x="73" y="91" fill="#087E75" font-weight="bold">ex</text><text x="99.5" y="91" fill="#53616C">ample.c</text><text x="192.3" y="91" fill="#087E75" font-weight="bold">om</text></g>
+<g stroke="#53616C" stroke-width="1.6" marker-end="url(#arrow)"><path d="M274 82 H322"/><path d="M516 82 H558"/></g>
+<text x="420" y="61" font-size="16" fill="#53616C">Character projection</text>
+<rect x="338" y="70" width="164" height="34" rx="4" fill="#087E75"/><text x="420" y="93" fill="#FFFFFF" font-size="20">(e, x, o, m)</text>
+<text x="724" y="61" font-size="16" fill="#53616C">Hash-based mapping</text>
+<text x="724" y="84" font-size="18">FNV-1a → mix → modulo m</text>
+<text x="724" y="105" font-size="16" fill="#53616C">Bit index: 4</text>
+<text x="20" y="151" text-anchor="start" font-weight="bold" font-size="21">(a) Construction</text>
+<g font-size="17" fill="#53616C"><text x="165" y="182">Stored key</text><text x="450" y="182">Projected tuple</text><text x="748" y="182">Set bit</text></g>
+<path d="M25 191 H875 M25 225 H875 M25 258 H875" stroke="#E2E6E9" stroke-width="1.3"/>
+<g font-size="20"><text x="165" y="215">example.com</text><text x="165" y="248">data.org</text><text x="450" y="215" fill="#087E75">(e, x, o, m)</text><text x="450" y="248" fill="#087E75">(d, a, r, g)</text><text x="748" y="215" font-weight="bold">4</text><text x="748" y="248" font-weight="bold">6</text></g>
+<path d="M748 265 V280 H450 V291" stroke="#53616C" fill="none" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="450" y="312" font-size="18" font-weight="bold">Partition bitmap after construction</text>
+<g font-size="16" fill="#53616C"><text x="275" y="336">0</text><text x="325" y="336">1</text><text x="375" y="336">2</text><text x="425" y="336">3</text><text x="475" y="336">4</text><text x="525" y="336">5</text><text x="575" y="336">6</text><text x="625" y="336">7</text></g>
+<g stroke="#AEBDCC" fill="#F7F9FA"><rect x="252" y="344" width="46" height="36"/><rect x="302" y="344" width="46" height="36"/><rect x="352" y="344" width="46" height="36"/><rect x="402" y="344" width="46" height="36"/><rect x="502" y="344" width="46" height="36"/><rect x="602" y="344" width="46" height="36"/></g>
+<g fill="#087E75"><rect x="452" y="344" width="46" height="36"/><rect x="552" y="344" width="46" height="36"/></g>
+<g font-size="21"><text x="275" y="369">0</text><text x="325" y="369">0</text><text x="375" y="369">0</text><text x="425" y="369">0</text><text x="475" y="369" fill="#FFFFFF">1</text><text x="525" y="369">0</text><text x="575" y="369" fill="#FFFFFF">1</text><text x="625" y="369">0</text></g>
+<text x="20" y="410" text-anchor="start" font-weight="bold" font-size="21">(b) Query-time pruning</text>
+<g fill="#53616C" font-size="17"><text x="130" y="437">Query key</text><text x="350" y="437">Projected tuple</text><text x="535" y="437">Index / bit</text><text x="755" y="437">Decision</text></g>
+<path d="M25 445 H875 M25 473 H875 M25 501 H875 M25 529 H875" stroke="#E2E6E9" stroke-width="1.3"/>
+<g font-size="18"><text x="130" y="466">example.com</text><text x="130" y="494">excellent.com</text><text x="130" y="522">test.net</text><text x="350" y="466" fill="#087E75">(e, x, o, m)</text><text x="350" y="494" fill="#087E75">(e, x, o, m)</text><text x="350" y="522" fill="#087E75">(t, e, e, t)</text><text x="535" y="466">4 / 1</text><text x="535" y="494">4 / 1</text><text x="535" y="522">1 / 0</text><text x="755" y="466">Retain (present)</text><text x="755" y="494" fill="#A66E23">Retain (false positive)</text><text x="755" y="522" fill="#087E75" font-weight="bold">Prune (absent)</text></g>
+</g>
+</svg>

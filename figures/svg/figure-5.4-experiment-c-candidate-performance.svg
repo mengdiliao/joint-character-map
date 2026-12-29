@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154mm" height="77.3422mm" viewBox="0 0 900 452" role="img"><title>Experiment C mean and best observed pruning rates</title>
+<rect x="0" y="0" width="900" height="452" fill="#FFFFFF" />
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#202832" text-anchor="middle">
+<rect x="175" y="13" width="22" height="17" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<text x="207" y="27" text-anchor="start">Mean</text>
+<rect x="330" y="13" width="22" height="17" fill="#087E75" />
+<text x="362" y="27" text-anchor="start">Best of 12</text>
+<line x1="530" y1="22" x2="563" y2="22" stroke="#3E679C" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:2"/>
+<text x="575" y="28" text-anchor="start">Optimized Bloom</text>
+<text x="18" y="214" transform="rotate(-90 18 214)" font-size="19">Pruning rate (%)</text>
+<text x="255" y="60" font-size="21" font-weight="bold">Uniform</text>
+<line x1="70" y1="348" x2="440" y2="348" stroke="#53616C" stroke-width="1.3" />
+<text x="58" y="354" text-anchor="end" fill="#53616C">0</text>
+<line x1="70" y1="294.4" x2="440" y2="294.4" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="300.4" text-anchor="end" fill="#53616C">5</text>
+<line x1="70" y1="240.8" x2="440" y2="240.8" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="246.8" text-anchor="end" fill="#53616C">10</text>
+<line x1="70" y1="187.2" x2="440" y2="187.2" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="193.2" text-anchor="end" fill="#53616C">15</text>
+<line x1="70" y1="133.6" x2="440" y2="133.6" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="139.6" text-anchor="end" fill="#53616C">20</text>
+<line x1="70" y1="80" x2="440" y2="80" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="58" y="86" text-anchor="end" fill="#53616C">25</text>
+<text x="107" y="374" font-size="17" font-weight="bold">C0</text>
+<text x="107" y="395" font-size="17">0</text>
+<text x="181" y="374" font-size="17" font-weight="bold">C1</text>
+<text x="181" y="395" font-size="17">2K</text>
+<text x="255" y="374" font-size="17" font-weight="bold">C2</text>
+<text x="255" y="395" font-size="17">8K</text>
+<text x="329" y="374" font-size="17" font-weight="bold">C3</text>
+<text x="329" y="395" font-size="17">16K</text>
+<text x="403" y="374" font-size="17" font-weight="bold">C4</text>
+<text x="403" y="395" font-size="17">32K</text>
+<text x="255" y="432" font-size="18">Sample records per file</text>
+<rect x="80.5" y="227.192" width="24" height="120.808" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="109.5" y="133.308" width="24" height="214.692" fill="#087E75" />
+<rect x="154.5" y="241.465" width="24" height="106.535" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="183.5" y="148.164" width="24" height="199.836" fill="#087E75" />
+<rect x="228.5" y="278.108" width="24" height="69.892" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="257.5" y="187.049" width="24" height="160.951" fill="#087E75" />
+<rect x="302.5" y="218.879" width="24" height="129.121" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="331.5" y="175.716" width="24" height="172.284" fill="#087E75" />
+<rect x="376.5" y="252.791" width="24" height="95.209" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="405.5" y="181.664" width="24" height="166.336" fill="#087E75" />
+<line x1="70" y1="196.306" x2="440" y2="196.306" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:4"/>
+<line x1="70" y1="196.306" x2="440" y2="196.306" stroke="#3E679C" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:2"/>
+<text x="703" y="60" font-size="21" font-weight="bold">Zipfian</text>
+<line x1="518" y1="348" x2="888" y2="348" stroke="#53616C" stroke-width="1.3" />
+<text x="506" y="354" text-anchor="end" fill="#53616C">0</text>
+<line x1="518" y1="294.4" x2="888" y2="294.4" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="300.4" text-anchor="end" fill="#53616C">5</text>
+<line x1="518" y1="240.8" x2="888" y2="240.8" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="246.8" text-anchor="end" fill="#53616C">10</text>
+<line x1="518" y1="187.2" x2="888" y2="187.2" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="193.2" text-anchor="end" fill="#53616C">15</text>
+<line x1="518" y1="133.6" x2="888" y2="133.6" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="139.6" text-anchor="end" fill="#53616C">20</text>
+<line x1="518" y1="80" x2="888" y2="80" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="506" y="86" text-anchor="end" fill="#53616C">25</text>
+<text x="555" y="374" font-size="17" font-weight="bold">C0</text>
+<text x="555" y="395" font-size="17">0</text>
+<text x="629" y="374" font-size="17" font-weight="bold">C1</text>
+<text x="629" y="395" font-size="17">2K</text>
+<text x="703" y="374" font-size="17" font-weight="bold">C2</text>
+<text x="703" y="395" font-size="17">8K</text>
+<text x="777" y="374" font-size="17" font-weight="bold">C3</text>
+<text x="777" y="395" font-size="17">16K</text>
+<text x="851" y="374" font-size="17" font-weight="bold">C4</text>
+<text x="851" y="395" font-size="17">32K</text>
+<text x="703" y="432" font-size="18">Sample records per file</text>
+<rect x="528.5" y="287.105" width="24" height="60.895" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="557.5" y="203.701" width="24" height="144.299" fill="#087E75" />
+<rect x="602.5" y="233.473" width="24" height="114.527" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="631.5" y="157.332" width="24" height="190.668" fill="#087E75" />
+<rect x="676.5" y="231.378" width="24" height="116.622" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="705.5" y="90.905" width="24" height="257.095" fill="#087E75" />
+<rect x="750.5" y="269.39" width="24" height="78.61" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="779.5" y="141.901" width="24" height="206.099" fill="#087E75" />
+<rect x="824.5" y="274.987" width="24" height="73.013" fill="#D6EAE7" stroke="#087E75" stroke-width="1.5"/>
+<rect x="853.5" y="181.749" width="24" height="166.251" fill="#087E75" />
+<line x1="518" y1="192.366" x2="888" y2="192.366" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:4"/>
+<line x1="518" y1="192.366" x2="888" y2="192.366" stroke="#3E679C" stroke-width="1.3" stroke-dasharray="7 5" style="stroke-width:2"/>
+</g></svg>

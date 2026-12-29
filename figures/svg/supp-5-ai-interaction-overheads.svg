@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154mm" height="119.7778mm" viewBox="0 0 900 700" role="img"><title>AI interaction overheads</title>
+<rect x="0" y="0" width="900" height="700" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#202832" text-anchor="middle">
+<circle cx="219" cy="23" r="5" fill="#087E75"/>
+<text x="231" y="29" text-anchor="start">Uniform</text>
+<path d="M365 17 L371 23 L365 29 L359 23 Z" fill="#8055A6"/>
+<text x="378" y="29" text-anchor="start">Zipfian</text>
+<rect x="515" y="18" width="10" height="10" fill="#53616C"/>
+<text x="534" y="29" text-anchor="start">Shared request</text>
+<text x="385.5" y="71" font-size="21" font-weight="bold">Input tokens (log scale)</text>
+<line x1="238" y1="87" x2="238" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="238" y="359" fill="#53616C">100</text>
+<line x1="311.75" y1="87" x2="311.75" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="311.75" y="359" fill="#53616C">1K</text>
+<line x1="385.5" y1="87" x2="385.5" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="385.5" y="359" fill="#53616C">10K</text>
+<line x1="459.25" y1="87" x2="459.25" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="459.25" y="359" fill="#53616C">100K</text>
+<line x1="533" y1="87" x2="533" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="533" y="359" fill="#53616C">1M</text>
+<text x="12" y="112" text-anchor="start">Basic Input</text>
+<line x1="238" y1="106" x2="533" y2="106" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<rect x="291.645" y="101" width="10" height="10" fill="#53616C"/>
+<text x="12" y="147" text-anchor="start">Profiles</text>
+<line x1="238" y1="141" x2="533" y2="141" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="331.402" cy="136" r="5" fill="#087E75"/>
+<path d="M331.211 140 L337.211 146 L331.211 152 L325.211 146 Z" fill="#8055A6"/>
+<text x="12" y="182" text-anchor="start">Raw 2K</text>
+<line x1="238" y1="176" x2="533" y2="176" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="435.72" cy="171" r="5" fill="#087E75"/>
+<path d="M435.576 175 L441.576 181 L435.576 187 L429.576 181 Z" fill="#8055A6"/>
+<text x="12" y="217" text-anchor="start">Raw 8K</text>
+<line x1="238" y1="211" x2="533" y2="211" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="479.456" cy="206" r="5" fill="#087E75"/>
+<path d="M479.529 210 L485.529 216 L479.529 222 L473.529 216 Z" fill="#8055A6"/>
+<text x="12" y="252" text-anchor="start">Profiles + Raw 8K</text>
+<line x1="238" y1="246" x2="533" y2="246" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="479.664" cy="241" r="5" fill="#087E75"/>
+<path d="M479.735 245 L485.735 251 L479.735 257 L473.735 251 Z" fill="#8055A6"/>
+<text x="12" y="287" text-anchor="start">Raw 16K</text>
+<line x1="238" y1="281" x2="533" y2="281" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="501.518" cy="276" r="5" fill="#087E75"/>
+<path d="M501.701 280 L507.701 286 L501.701 292 L495.701 286 Z" fill="#8055A6"/>
+<text x="12" y="322" text-anchor="start">Raw 32K</text>
+<line x1="238" y1="316" x2="533" y2="316" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="523.673" cy="311" r="5" fill="#087E75"/>
+<path d="M523.835 315 L529.835 321 L523.835 327 L517.835 321 Z" fill="#8055A6"/>
+<text x="724.5" y="71" font-size="21" font-weight="bold">Output tokens</text>
+<line x1="577" y1="87" x2="577" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="577" y="359" fill="#53616C">0</text>
+<line x1="650.75" y1="87" x2="650.75" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="650.75" y="359" fill="#53616C">1K</text>
+<line x1="724.5" y1="87" x2="724.5" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="724.5" y="359" fill="#53616C">2K</text>
+<line x1="798.25" y1="87" x2="798.25" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="798.25" y="359" fill="#53616C">3K</text>
+<line x1="872" y1="87" x2="872" y2="334" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="872" y="359" fill="#53616C">4K</text>
+<line x1="577" y1="106" x2="872" y2="106" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<rect x="679.601" y="101" width="10" height="10" fill="#53616C"/>
+<line x1="577" y1="141" x2="872" y2="141" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="808.501" cy="136" r="5" fill="#087E75"/>
+<path d="M712.626 140 L718.626 146 L712.626 152 L706.626 146 Z" fill="#8055A6"/>
+<line x1="577" y1="176" x2="872" y2="176" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="712.7" cy="171" r="5" fill="#087E75"/>
+<path d="M722.73 175 L728.73 181 L722.73 187 L716.73 181 Z" fill="#8055A6"/>
+<line x1="577" y1="211" x2="872" y2="211" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="686.445" cy="206" r="5" fill="#087E75"/>
+<path d="M730.474 210 L736.474 216 L730.474 222 L724.474 216 Z" fill="#8055A6"/>
+<line x1="577" y1="246" x2="872" y2="246" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="775.24" cy="241" r="5" fill="#087E75"/>
+<path d="M804.15 245 L810.15 251 L804.15 257 L798.15 251 Z" fill="#8055A6"/>
+<line x1="577" y1="281" x2="872" y2="281" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="678.259" cy="276" r="5" fill="#087E75"/>
+<path d="M762.481 280 L768.481 286 L762.481 292 L756.481 286 Z" fill="#8055A6"/>
+<line x1="577" y1="316" x2="872" y2="316" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="693.673" cy="311" r="5" fill="#087E75"/>
+<path d="M696.475 315 L702.475 321 L696.475 327 L690.475 321 Z" fill="#8055A6"/>
+<text x="385.5" y="398" font-size="21" font-weight="bold">Token counting (s)</text>
+<line x1="238" y1="414" x2="238" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="238" y="686" fill="#53616C">0</text>
+<line x1="311.75" y1="414" x2="311.75" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="311.75" y="686" fill="#53616C">0.2</text>
+<line x1="385.5" y1="414" x2="385.5" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="385.5" y="686" fill="#53616C">0.4</text>
+<line x1="459.25" y1="414" x2="459.25" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="459.25" y="686" fill="#53616C">0.6</text>
+<line x1="533" y1="414" x2="533" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="533" y="686" fill="#53616C">0.8</text>
+<text x="12" y="439" text-anchor="start">Basic Input</text>
+<line x1="238" y1="433" x2="533" y2="433" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<rect x="307.661" y="428" width="10" height="10" fill="#53616C"/>
+<text x="12" y="474" text-anchor="start">Profiles</text>
+<line x1="238" y1="468" x2="533" y2="468" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="309.819" cy="463" r="5" fill="#087E75"/>
+<path d="M345.223 467 L351.223 473 L345.223 479 L339.223 473 Z" fill="#8055A6"/>
+<text x="12" y="509" text-anchor="start">Raw 2K</text>
+<line x1="238" y1="503" x2="533" y2="503" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="345.136" cy="498" r="5" fill="#087E75"/>
+<path d="M331.536 502 L337.536 508 L331.536 514 L325.536 508 Z" fill="#8055A6"/>
+<text x="12" y="544" text-anchor="start">Raw 8K</text>
+<line x1="238" y1="538" x2="533" y2="538" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="380.933" cy="533" r="5" fill="#087E75"/>
+<path d="M333.926 537 L339.926 543 L333.926 549 L327.926 543 Z" fill="#8055A6"/>
+<text x="12" y="579" text-anchor="start">Profiles + Raw 8K</text>
+<line x1="238" y1="573" x2="533" y2="573" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="499.822" cy="568" r="5" fill="#087E75"/>
+<path d="M487.134 572 L493.134 578 L487.134 584 L481.134 578 Z" fill="#8055A6"/>
+<text x="12" y="614" text-anchor="start">Raw 16K</text>
+<line x1="238" y1="608" x2="533" y2="608" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="445.767" cy="603" r="5" fill="#087E75"/>
+<path d="M443.327 607 L449.327 613 L443.327 619 L437.327 613 Z" fill="#8055A6"/>
+<text x="12" y="649" text-anchor="start">Raw 32K</text>
+<line x1="238" y1="643" x2="533" y2="643" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="430.025" cy="638" r="5" fill="#087E75"/>
+<path d="M466.575 642 L472.575 648 L466.575 654 L460.575 648 Z" fill="#8055A6"/>
+<text x="724.5" y="398" font-size="21" font-weight="bold">Generation (s)</text>
+<line x1="577" y1="414" x2="577" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="577" y="686" fill="#53616C">0</text>
+<line x1="650.75" y1="414" x2="650.75" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="650.75" y="686" fill="#53616C">10</text>
+<line x1="724.5" y1="414" x2="724.5" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="724.5" y="686" fill="#53616C">20</text>
+<line x1="798.25" y1="414" x2="798.25" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="798.25" y="686" fill="#53616C">30</text>
+<line x1="872" y1="414" x2="872" y2="661" stroke="#E2E6E9" stroke-width="1.3" />
+<text x="872" y="686" fill="#53616C">40</text>
+<line x1="577" y1="433" x2="872" y2="433" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<rect x="694.507" y="428" width="10" height="10" fill="#53616C"/>
+<line x1="577" y1="468" x2="872" y2="468" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="831.016" cy="463" r="5" fill="#087E75"/>
+<path d="M723.834 467 L729.834 473 L723.834 479 L717.834 473 Z" fill="#8055A6"/>
+<line x1="577" y1="503" x2="872" y2="503" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="730.707" cy="498" r="5" fill="#087E75"/>
+<path d="M722.341 502 L728.341 508 L722.341 514 L716.341 508 Z" fill="#8055A6"/>
+<line x1="577" y1="538" x2="872" y2="538" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="724.894" cy="533" r="5" fill="#087E75"/>
+<path d="M727.894 537 L733.894 543 L727.894 549 L721.894 543 Z" fill="#8055A6"/>
+<line x1="577" y1="573" x2="872" y2="573" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="802.687" cy="568" r="5" fill="#087E75"/>
+<path d="M839.189 572 L845.189 578 L839.189 584 L833.189 578 Z" fill="#8055A6"/>
+<line x1="577" y1="608" x2="872" y2="608" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="762.252" cy="603" r="5" fill="#087E75"/>
+<path d="M816.511 607 L822.511 613 L816.511 619 L810.511 613 Z" fill="#8055A6"/>
+<line x1="577" y1="643" x2="872" y2="643" stroke="#E2E6E9" stroke-width="1.3" stroke-opacity="0.5"/>
+<circle cx="845.053" cy="638" r="5" fill="#087E75"/>
+<path d="M722.611 642 L728.611 648 L722.611 654 L716.611 648 Z" fill="#8055A6"/>
+</g></svg>

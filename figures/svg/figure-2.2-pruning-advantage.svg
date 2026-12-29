@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154mm" height="70.84mm" viewBox="0 0 900 414" role="img" aria-labelledby="title desc">
+<title id="title">Pruning advantage across partition sizes and bitmap budgets</title>
+<desc id="desc">Two aligned heatmaps of Joint CM minus Optimized Bloom pruning rate, in percentage points. Blue positive, red negative; fixed workload-specific positions, 40 comparisons.</desc>
+<rect width="900" height="414" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#202832" font-size="17" text-anchor="middle">
+<text x="288" y="24" font-size="21" font-weight="600">(a) Uniform</text>
+<text x="288" y="46" fill="#53616C" font-size="17">S = (1, 3, 5, 11)</text>
+<text x="114" y="89" text-anchor="end" font-size="16">500</text>
+<rect x="124" y="62" width="82" height="43" fill="rgb(242,245,246)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="165" y="89" fill="#202832" font-size="18">+1.3</text>
+<rect x="206" y="62" width="82" height="43" fill="rgb(248,242,238)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="247" y="89" fill="#202832" font-size="18">−2.1</text>
+<rect x="288" y="62" width="82" height="43" fill="rgb(251,228,215)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="329" y="89" fill="#202832" font-size="18">−7.3</text>
+<rect x="370" y="62" width="82" height="43" fill="rgb(246,177,145)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="411" y="89" fill="#202832" font-size="18">−19.5</text>
+<text x="114" y="132" text-anchor="end" font-size="16">2,000</text>
+<rect x="124" y="105" width="82" height="43" fill="rgb(236,242,245)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="165" y="132" fill="#202832" font-size="18">+3.1</text>
+<rect x="206" y="105" width="82" height="43" fill="rgb(248,240,236)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="247" y="132" fill="#202832" font-size="18">−2.6</text>
+<rect x="288" y="105" width="82" height="43" fill="rgb(253,217,197)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="329" y="132" fill="#202832" font-size="18">−11.4</text>
+<rect x="370" y="105" width="82" height="43" fill="rgb(232,138,109)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="411" y="132" fill="#202832" font-size="18">−26.3</text>
+<text x="114" y="175" text-anchor="end" font-size="16">8,000</text>
+<rect x="124" y="148" width="82" height="43" fill="rgb(230,239,244)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="165" y="175" fill="#202832" font-size="18">+4.9</text>
+<rect x="206" y="148" width="82" height="43" fill="rgb(249,239,233)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="247" y="175" fill="#202832" font-size="18">−3.2</text>
+<rect x="288" y="148" width="82" height="43" fill="rgb(250,200,175)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="329" y="175" fill="#202832" font-size="18">−14.9</text>
+<rect x="370" y="148" width="82" height="43" fill="rgb(217,102,81)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="411" y="175" fill="#202832" font-size="18">−32.1</text>
+<text x="114" y="218" text-anchor="end" font-size="16">32,000</text>
+<rect x="124" y="191" width="82" height="43" fill="rgb(229,239,244)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="165" y="218" fill="#202832" font-size="18">+5.2</text>
+<rect x="206" y="191" width="82" height="43" fill="rgb(250,231,220)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="247" y="218" fill="#202832" font-size="18">−6.2</text>
+<rect x="288" y="191" width="82" height="43" fill="rgb(245,170,136)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="329" y="218" fill="#202832" font-size="18">−21.1</text>
+<rect x="370" y="191" width="82" height="43" fill="rgb(190,48,54)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="411" y="218" fill="#FFFFFF" font-size="18">−40.4</text>
+<text x="114" y="261" text-anchor="end" font-size="16">128,000</text>
+<rect x="124" y="234" width="82" height="43" fill="rgb(234,241,245)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="165" y="261" fill="#202832" font-size="18">+3.9</text>
+<rect x="206" y="234" width="82" height="43" fill="rgb(253,217,196)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="247" y="261" fill="#202832" font-size="18">−11.5</text>
+<rect x="288" y="234" width="82" height="43" fill="rgb(223,117,93)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="329" y="261" fill="#202832" font-size="18">−29.6</text>
+<rect x="370" y="234" width="82" height="43" fill="rgb(133,9,36)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="411" y="261" fill="#FFFFFF" font-size="18">−50.7</text>
+<text x="165" y="299" font-size="16">0.512</text>
+<text x="247" y="299" font-size="16">1.024</text>
+<text x="329" y="299" font-size="16">2.048</text>
+<text x="411" y="299" font-size="16">4.096</text>
+<text x="684" y="24" font-size="21" font-weight="600">(b) Zipfian</text>
+<text x="684" y="46" fill="#53616C" font-size="17">S = (6, 7, −10, −5)</text>
+<rect x="520" y="62" width="82" height="43" fill="rgb(247,245,244)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="561" y="89" fill="#202832" font-size="18">−0.6</text>
+<rect x="602" y="62" width="82" height="43" fill="rgb(249,239,234)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="643" y="89" fill="#202832" font-size="18">−3.0</text>
+<rect x="684" y="62" width="82" height="43" fill="rgb(249,239,233)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="725" y="89" fill="#202832" font-size="18">−3.2</text>
+<rect x="766" y="62" width="82" height="43" fill="rgb(253,219,199)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="807" y="89" fill="#202832" font-size="18">−11.1</text>
+<rect x="520" y="105" width="82" height="43" fill="rgb(248,242,239)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="561" y="132" fill="#202832" font-size="18">−1.8</text>
+<rect x="602" y="105" width="82" height="43" fill="rgb(250,235,226)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="643" y="132" fill="#202832" font-size="18">−4.9</text>
+<rect x="684" y="105" width="82" height="43" fill="rgb(233,240,244)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="725" y="132" fill="#202832" font-size="18">+4.1</text>
+<rect x="766" y="105" width="82" height="43" fill="rgb(249,236,228)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="807" y="132" fill="#202832" font-size="18">−4.4</text>
+<rect x="520" y="148" width="82" height="43" fill="rgb(221,235,242)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="561" y="175" fill="#202832" font-size="18">+7.6</text>
+<rect x="602" y="148" width="82" height="43" fill="rgb(209,229,240)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="643" y="175" fill="#202832" font-size="18">+10.9</text>
+<rect x="684" y="148" width="82" height="43" fill="rgb(227,237,243)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="725" y="175" fill="#202832" font-size="18">+5.9</text>
+<rect x="766" y="148" width="82" height="43" fill="rgb(250,235,226)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="807" y="175" fill="#202832" font-size="18">−4.8</text>
+<rect x="520" y="191" width="82" height="43" fill="rgb(174,211,230)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="561" y="218" fill="#202832" font-size="18">+17.1</text>
+<rect x="602" y="191" width="82" height="43" fill="rgb(199,224,237)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="643" y="218" fill="#202832" font-size="18">+12.8</text>
+<rect x="684" y="191" width="82" height="43" fill="rgb(249,239,234)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="725" y="218" fill="#202832" font-size="18">−3.0</text>
+<rect x="766" y="191" width="82" height="43" fill="rgb(253,219,200)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="807" y="218" fill="#202832" font-size="18">−10.8</text>
+<rect x="520" y="234" width="82" height="43" fill="rgb(218,233,242)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="561" y="261" fill="#202832" font-size="18">+8.4</text>
+<rect x="602" y="234" width="82" height="43" fill="rgb(216,233,241)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="643" y="261" fill="#202832" font-size="18">+8.8</text>
+<rect x="684" y="234" width="82" height="43" fill="rgb(249,236,228)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="725" y="261" fill="#202832" font-size="18">−4.5</text>
+<rect x="766" y="234" width="82" height="43" fill="rgb(227,126,100)" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="807" y="261" fill="#202832" font-size="18">−28.2</text>
+<text x="561" y="299" font-size="16">0.512</text>
+<text x="643" y="299" font-size="16">1.024</text>
+<text x="725" y="299" font-size="16">2.048</text>
+<text x="807" y="299" font-size="16">4.096</text>
+<text x="18" y="170" transform="rotate(-90 18 170)" font-size="18">Partition size</text>
+<text x="486" y="325" font-size="18">Nominal bitmap budget (bits per key)</text>
+<defs><linearGradient id="scale"><stop offset="0%" stop-color="#67001F"/><stop offset="10%" stop-color="#B2182B"/><stop offset="20%" stop-color="#D6604D"/><stop offset="30%" stop-color="#F4A582"/><stop offset="40%" stop-color="#FDDBC7"/><stop offset="50%" stop-color="#F7F7F7"/><stop offset="60%" stop-color="#D1E5F0"/><stop offset="70%" stop-color="#92C5DE"/><stop offset="80%" stop-color="#4393C3"/><stop offset="90%" stop-color="#2166AC"/><stop offset="100%" stop-color="#053061"/></linearGradient></defs>
+<text x="450" y="353" font-size="17">Joint CM − Optimized Bloom (pp)</text>
+<rect x="280" y="365" width="340" height="15" fill="url(#scale)" stroke="#AEBDCC" stroke-width="0.7"/>
+<text x="264" y="377" text-anchor="end" fill="#53616C" font-size="16">Bloom advantage</text>
+<text x="636" y="377" text-anchor="start" fill="#53616C" font-size="16">Joint CM advantage</text>
+<path d="M280 380v5" stroke="#202832" stroke-width="1"/>
+<text x="280" y="403" font-size="16">−55</text>
+<path d="M372.72727272727275 380v5" stroke="#202832" stroke-width="1"/>
+<text x="372.72727272727275" y="403" font-size="16">−25</text>
+<path d="M450 380v5" stroke="#202832" stroke-width="1"/>
+<text x="450" y="403" font-size="16">0</text>
+<path d="M527.2727272727273 380v5" stroke="#202832" stroke-width="1"/>
+<text x="527.2727272727273" y="403" font-size="16">+25</text>
+<path d="M620 380v5" stroke="#202832" stroke-width="1"/>
+<text x="620" y="403" font-size="16">+55</text>
+</g></svg>
