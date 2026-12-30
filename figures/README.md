@@ -114,7 +114,7 @@ This plot accompanies Table 2.3. The same eight candidates are compared on Unifo
 
 ### Section 5.4.2 · Token usage and generation time
 
-This companion to Tables 5.2 and 5.3 includes additional diagnostics. The token-counting time shown here is excluded from the overhead measures reported in the thesis.
+This companion to Tables 5.3 and 5.4 includes additional diagnostics. The token-counting time shown here is excluded from the overhead measures reported in the thesis.
 
 [![Input tokens, output tokens, counting time and generation time across input conditions.](png/supp-5-ai-interaction-overheads.png)](svg/supp-5-ai-interaction-overheads.svg)
 
